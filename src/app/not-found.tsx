@@ -4,14 +4,6 @@ import { FiArrowLeft } from "react-icons/fi";
 export default function NotFound() {
   return (
     <div className="min-h-dvh flex flex-col items-center justify-center bg-page text-primary p-6 text-center select-none">
-      {/* Background Orbs to match the theme */}
-      <div aria-hidden="true" className="pointer-events-none fixed inset-0 -z-10 overflow-hidden">
-        <div
-          className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 h-[600px] w-[600px] rounded-full blur-[120px] opacity-40 mix-blend-multiply dark:mix-blend-screen"
-          style={{ background: "radial-gradient(circle, rgba(0,113,227,0.3), transparent 70%)" }}
-        />
-      </div>
-
       <header className="max-w-md">
         <h1 className="text-8xl font-black tracking-tight text-link/40 sm:text-9xl mb-4">
           404

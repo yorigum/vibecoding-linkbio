@@ -2,13 +2,13 @@
 
 import { useState, useEffect } from "react";
 import Image from "next/image";
+import { MotionConfig } from "motion/react";
 import { Footer } from "@/components/layout/Footer";
 import { Navbar } from "@/components/layout/Navbar";
 import { CTA } from "@/components/sections/CTA";
 import { Features } from "@/components/sections/Features";
 import { Hero } from "@/components/sections/Hero";
 import { TechStack } from "@/components/sections/TechStack";
-import { DevTools } from "@/components/sections/DevTools";
 import { FiArrowUpRight, FiBookOpen } from "react-icons/fi";
 
 import allPageData from "@/data/pageContent.json";
@@ -26,10 +26,19 @@ function focusRing() {
   return "focus:outline-none focus-visible:ring-2 focus-visible:ring-link/60 focus-visible:ring-offset-2 focus-visible:ring-offset-page";
 }
 
+interface RssItem {
+  title?: string;
+  description?: string;
+  content?: string;
+  link?: string;
+  thumbnail?: string;
+  categories?: string[];
+}
+
 export function InteractivePage({ initialLang = "en" }: { initialLang?: "en" | "id" }) {
   const [lang, setLang] = useState<"en" | "id">(initialLang);
-  const [mediumArticles, setMediumArticles] = useState<{ title: string, body: string, href: string, image: string }[] | null>(null);
-  const pageData = (allPageData as any)[lang];
+  const [mediumArticles, setMediumArticles] = useState<{ title: string; body: string; href: string; image: string }[] | null>(null);
+  const pageData = lang === "id" ? allPageData.id : allPageData.en;
 
   useEffect(() => {
     setLang(initialLang);
@@ -44,22 +53,22 @@ export function InteractivePage({ initialLang = "en" }: { initialLang?: "en" | "
           { signal: controller.signal }
         );
         if (res.ok) {
-          const data = await res.json();
+          const data: { status?: string; items?: RssItem[] } = await res.json();
           if (data?.status === "ok" && Array.isArray(data.items)) {
             const relevantKeywords = ["android", "development", "developer", "kotlin", "jetpack", "architecture", "mobile", "vibecoding", "coding", "senior", "vibe coding"];
-            const filtered = data.items.filter((item: any) => {
+            const filtered = data.items.filter((item) => {
               if (!item.categories || item.categories.length === 0) return true;
-              return item.categories.some((cat: string) => relevantKeywords.includes(cat.toLowerCase()));
+              return item.categories.some((cat) => relevantKeywords.includes(cat.toLowerCase()));
             });
 
             const finalItems = filtered.length > 0 ? filtered : data.items;
-            const mapped = finalItems.map((item: any) => {
+            const mapped = finalItems.map((item) => {
               const imgMatch = item.content?.match(/<img[^>]+src="([^">]+)"/);
               const fallbackImg = "https://images.pexels.com/photos/943096/pexels-photo-943096.jpeg";
               return {
-                title: item.title,
-                body: item.description ? item.description.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').substring(0, 120) + '...' : '',
-                href: item.link ? item.link.split('?')[0] : 'https://medium.com/@yohanesrizky',
+                title: item.title ?? "",
+                body: item.description ? item.description.replace(/<[^>]+>/g, "").replace(/&amp;/g, "&").substring(0, 120) + "..." : "",
+                href: item.link ? item.link.split("?")[0] : "https://medium.com/@yohanesrizky",
                 image: item.thumbnail || (imgMatch ? imgMatch[1] : fallbackImg)
               };
             });
@@ -77,59 +86,114 @@ export function InteractivePage({ initialLang = "en" }: { initialLang?: "en" | "
   const activeArticles = (mediumArticles || pageData.studio.items).slice(0, 3);
 
   return (
-    <div className="min-h-dvh flex flex-col text-primary transition-colors duration-300">
-      <Navbar
+    <MotionConfig reducedMotion="user">
+      <div className="min-h-dvh flex flex-col text-primary transition-colors duration-300">
+        <a
+          href="#main-content"
+          className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-full focus:bg-cta focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-link/60"
+        >
+          {lang === "en" ? "Skip to main content" : "Langsung ke konten utama"}
+        </a>
+        <Navbar
         lang={lang}
         onLangChange={setLang}
-        ctaLabel={pageData.hero.primaryCtaLabel}
+        ctaLabel={pageData.meta.navCtaLabel}
+        ctaHref={pageData.meta.navCtaHref}
         links={[
           { href: "#stack", label: "Tech Stack" },
+          { href: "#case-studies", label: lang === "en" ? "Case Studies" : "Studi Kasus" },
           { href: "#career", label: lang === "en" ? "Experience" : "Pengalaman" },
         ]}
       />
       <main id="main-content">
-        <Hero {...pageData.hero} />
-        <TechStack id="stack" />
-        <Features {...pageData.features as any} />
+        <Hero {...pageData.hero} roleTitle={pageData.meta.roleTitle} />
+        <TechStack id="stack" lang={lang} />
+        <Features {...pageData.features} />
 
-        {/* Development Methodology (Clean sequence without 01/02/03 index bubbles) */}
-        <section className="py-16 sm:py-24">
-          <div className="mx-auto max-w-6xl px-4 sm:px-6">
-            <header className="max-w-2xl mb-12">
-              <p className="text-xs font-semibold tracking-wider uppercase text-link mb-2">Process & Delivery</p>
-              <h2 className="text-3xl font-bold tracking-tight sm:text-4xl text-primary">
-                {pageData.howItWorks.title}
-              </h2>
-              <p className="mt-4 text-base text-secondary leading-relaxed">
-                {pageData.howItWorks.subtitle}
-              </p>
-            </header>
+        {/* Featured Case Studies */}
+        {pageData.caseStudies && (
+          <section id={pageData.caseStudies.id || "case-studies"} className="scroll-mt-24 py-16 sm:py-24">
+            <div className="mx-auto max-w-6xl px-4 sm:px-6">
+              <header className="max-w-2xl mb-12">
+                <p className="text-xs font-semibold tracking-wider uppercase text-link mb-2">
+                  {pageData.caseStudies.eyebrow}
+                </p>
+                <h2 className="text-3xl font-bold tracking-tight sm:text-4xl text-primary">
+                  {pageData.caseStudies.title}
+                </h2>
+                <p className="mt-4 text-base text-secondary leading-relaxed">
+                  {pageData.caseStudies.subtitle}
+                </p>
+              </header>
 
-            <div className="grid gap-6 md:grid-cols-3">
-              {pageData.howItWorks.steps.map((s: any) => (
-                <div
-                  key={s.title}
-                  className={cn(surfaceCard(), "p-7 sm:p-8 flex flex-col justify-between", surfaceCardHover())}
-                >
-                  <div>
-                    <h3 className="text-lg font-bold tracking-tight text-primary">
-                      {s.title}
-                    </h3>
-                    <p className="mt-3 text-sm leading-relaxed text-secondary">
-                      {s.body}
-                    </p>
-                  </div>
-                </div>
-              ))}
+              <div className="grid gap-6 md:grid-cols-2">
+                {pageData.caseStudies.items.map((study) => (
+                  <article
+                    key={study.title}
+                    className={cn(surfaceCard(), "p-7 sm:p-8 flex flex-col justify-between", surfaceCardHover())}
+                  >
+                    <div>
+                      <p className="text-xs font-semibold text-link tracking-wide">
+                        {study.domain}
+                      </p>
+                      <h3 className="mt-2 text-xl font-bold tracking-tight text-primary">
+                        {study.title}
+                      </h3>
+
+                      <dl className="mt-6 space-y-4 text-sm">
+                        <div>
+                          <dt className="text-xs font-semibold uppercase tracking-wider text-secondary">
+                            {pageData.caseStudies.labels.problem}
+                          </dt>
+                          <dd className="mt-1 leading-relaxed text-secondary">
+                            {study.problem}
+                          </dd>
+                        </div>
+                        <div>
+                          <dt className="text-xs font-semibold uppercase tracking-wider text-secondary">
+                            {pageData.caseStudies.labels.architecture}
+                          </dt>
+                          <dd className="mt-1 leading-relaxed text-primary">
+                            {study.architecture}
+                          </dd>
+                        </div>
+                        <div>
+                          <dt className="text-xs font-semibold uppercase tracking-wider text-secondary">
+                            {pageData.caseStudies.labels.outcome}
+                          </dt>
+                          <dd className="mt-1 leading-relaxed text-secondary">
+                            {study.outcome}
+                          </dd>
+                        </div>
+                      </dl>
+                    </div>
+
+                    {study.tags && study.tags.length > 0 && (
+                      <div className="mt-6 pt-5 border-t border-border/50 flex flex-wrap gap-2">
+                        {study.tags.map((tag: string) => (
+                          <span
+                            key={tag}
+                            className="rounded-xl border border-border/50 bg-primary/5 px-3 py-1 text-xs font-medium text-secondary"
+                          >
+                            {tag}
+                          </span>
+                        ))}
+                      </div>
+                    )}
+                  </article>
+                ))}
+              </div>
             </div>
-          </div>
-        </section>
+          </section>
+        )}
 
         {/* Career & Experience Ledger (Clean executive rows, no vertical pipe lines) */}
-        <article id="career" className="py-16 sm:py-24 bg-page/40">
+        <article id="career" className="scroll-mt-24 py-16 sm:py-24 bg-page/40">
           <div className="mx-auto max-w-6xl px-4 sm:px-6">
             <header className="max-w-2xl mb-12">
-              <p className="text-xs font-semibold tracking-wider uppercase text-link mb-2">Track Record</p>
+              <p className="text-xs font-semibold tracking-wider uppercase text-link mb-2">
+                {lang === "en" ? "Track Record" : "Rekam Jejak"}
+              </p>
               <h2 className="text-3xl font-bold tracking-tight sm:text-4xl text-primary">
                 {pageData.career.title}
               </h2>
@@ -139,7 +203,7 @@ export function InteractivePage({ initialLang = "en" }: { initialLang?: "en" | "
             </header>
 
             <div className="space-y-6">
-              {pageData.career.roles.map((role: any, idx: number) => (
+              {pageData.career.roles.map((role, idx: number) => (
                 <div
                   key={idx}
                   className={cn(surfaceCard(), "p-6 sm:p-8", surfaceCardHover())}
@@ -217,15 +281,14 @@ export function InteractivePage({ initialLang = "en" }: { initialLang?: "en" | "
 
         <CTA {...pageData.cta} />
 
-
-        <DevTools {...pageData.devTools} />
-
         {/* Editorial Articles / Medium Studio */}
-        <section id="studio" className="py-16 sm:py-24 bg-page/40">
+        <section id="studio" className="scroll-mt-24 py-16 sm:py-24 bg-page/40">
           <div className="mx-auto max-w-6xl px-4 sm:px-6">
             <header className="flex flex-col sm:flex-row sm:items-end justify-between gap-6 max-w-6xl mb-12">
               <div className="max-w-2xl">
-                <p className="text-xs font-semibold tracking-wider uppercase text-link mb-2">Technical Writing</p>
+                <p className="text-xs font-semibold tracking-wider uppercase text-link mb-2">
+                  {lang === "en" ? "Technical Writing" : "Tulisan Teknis"}
+                </p>
                 <h2 className="text-3xl font-bold tracking-tight sm:text-4xl text-primary">
                   {pageData.studio.title}
                 </h2>
@@ -246,7 +309,7 @@ export function InteractivePage({ initialLang = "en" }: { initialLang?: "en" | "
             </header>
 
             <div className="grid gap-6 md:grid-cols-3">
-              {activeArticles.map((x: any, idx: number) => (
+              {activeArticles.map((x, idx: number) => (
                 <a
                   key={x.title + idx}
                   href={x.href}
@@ -287,7 +350,8 @@ export function InteractivePage({ initialLang = "en" }: { initialLang?: "en" | "
         </section>
       </main>
 
-      <Footer />
-    </div>
+      <Footer lang={lang} />
+      </div>
+    </MotionConfig>
   );
 }

@@ -11,6 +11,7 @@ export interface HeroProps {
   className?: string;
   headline?: string;
   subtitle?: string;
+  roleTitle?: string;
   primaryCtaLabel?: string;
   primaryCtaHref?: string;
   secondaryCtaLabel?: string;
@@ -20,12 +21,13 @@ export interface HeroProps {
 
 export function Hero({
   className,
-  headline = "Scalable Architecture,\nMaintainable Mobile Apps",
-  subtitle = "I'm Yohanes Rizky, an Android Developer specializing in Kotlin, Jetpack Compose, and enterprise-grade mobile architecture.",
-  primaryCtaLabel = "See the tech stack",
-  primaryCtaHref = "#services",
-  secondaryCtaLabel = "See selected work",
-  secondaryCtaHref = "#portfolio",
+  headline = "Android Mobile Developer\nfor Production Mobile Apps",
+  subtitle = "I build maintainable Android apps with Kotlin, Jetpack Compose, and Clean Architecture.",
+  roleTitle = "Android Mobile Developer • Jakarta",
+  primaryCtaLabel = "View Case Studies",
+  primaryCtaHref = "#case-studies",
+  secondaryCtaLabel = "Explore Tech Stack",
+  secondaryCtaHref = "#stack",
   image = "/media/profile_pict.jpeg",
 }: HeroProps) {
   return (
@@ -91,7 +93,7 @@ export function Hero({
               />
               <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent p-6 text-white">
                 <p className="text-sm font-semibold tracking-tight">Yohanes Rizky Gumilir</p>
-                <p className="text-xs text-white/80">Senior Android Developer & Sound Designer</p>
+                <p className="text-xs text-white/80">{roleTitle}</p>
               </div>
             </div>
           </motion.div>

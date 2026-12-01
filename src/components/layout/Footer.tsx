@@ -16,16 +16,27 @@ export interface FooterProps {
   className?: string;
   links?: FooterLink[];
   copyright?: string;
+  lang?: "en" | "id";
 }
 
 export function Footer({
   className,
-  links = [
-    { href: "#portfolio", label: "Portfolio" },
-    { href: "#services", label: "Services" },
-  ],
-  copyright = "Copyright © 2026",
+  links,
+  copyright = "Copyright © 2026 Yohanes Rizky Gumilir",
+  lang = "en",
 }: FooterProps) {
+  const resolvedLinks = links ?? [
+    { href: "#case-studies", label: lang === "en" ? "Case Studies" : "Studi Kasus" },
+    { href: "#stack", label: "Tech Stack" },
+    { href: "#career", label: lang === "en" ? "Experience" : "Pengalaman" },
+    { href: "#studio", label: lang === "en" ? "Writing" : "Tulisan" },
+  ];
+
+  const summary =
+    lang === "id"
+      ? "Android Mobile Developer di Jakarta yang membangun aplikasi Kotlin, Jetpack Compose, dan Clean Architecture."
+      : "Android Mobile Developer in Jakarta building maintainable Kotlin, Jetpack Compose, and Clean Architecture apps.";
+
   return (
     <footer className={cn("border-t border-border/50 py-14", className)}>
       <Container>
@@ -33,21 +44,21 @@ export function Footer({
           <div>
             <BrandLogo className="h-10 w-auto" />
             <address className="mt-4 not-italic text-sm leading-relaxed text-secondary">
-              I'm Yohanes Rizky Gumilir, an Android Developer specializing in Kotlin and Jetpack Compose, and a passionate Music Producer.
+              {summary}
               <br />
               <span className="mt-2 block">Jakarta, Indonesia • yoriworks@gmail.com</span>
             </address>
             <div className="mt-5">
-              <Badge>Mobile • Music</Badge>
+              <Badge>Android • Kotlin • Compose</Badge>
             </div>
           </div>
 
           <div>
             <p className="text-sm font-semibold tracking-tight text-primary">
-              Quick Links
+              {lang === "id" ? "Navigasi" : "Quick Links"}
             </p>
             <ul className="mt-4 space-y-2 text-sm text-secondary">
-              {links.map((l) => (
+              {resolvedLinks.map((l) => (
                 <li key={l.href}>
                   <a
                     href={l.href}
