@@ -42,7 +42,7 @@ export function Footer({
       <Container>
         <div className="grid gap-10 md:grid-cols-3 md:items-start">
           <div>
-            <BrandLogo className="h-10 w-auto" />
+            <BrandLogo className="h-16 w-auto" />
             <address className="mt-4 not-italic text-sm leading-relaxed text-secondary">
               {summary}
               <br />

@@ -168,21 +168,45 @@ export function InteractivePage({ initialLang = "en" }: { initialLang?: "en" | "
                       </dl>
                     </div>
 
-                    {study.tags && study.tags.length > 0 && (
-                      <div className="mt-6 pt-5 border-t border-border/50 flex flex-wrap gap-2">
-                        {study.tags.map((tag: string) => (
-                          <span
-                            key={tag}
-                            className="rounded-xl border border-border/50 bg-primary/5 px-3 py-1 text-xs font-medium text-secondary"
+                    {("referenceHref" in study && study.referenceHref && "referenceLabel" in study && study.referenceLabel) || (study.tags && study.tags.length > 0) ? (
+                      <div className="mt-6 pt-5 border-t border-border/50 space-y-4">
+                        {"referenceHref" in study && study.referenceHref && "referenceLabel" in study && study.referenceLabel ? (
+                          <a
+                            href={study.referenceHref}
+                            target="_blank"
+                            rel="noreferrer noopener"
+                            className={cn(
+                              "inline-flex items-center gap-1.5 text-xs font-semibold text-link hover:underline rounded-sm",
+                              focusRing()
+                            )}
                           >
-                            {tag}
-                          </span>
-                        ))}
+                            <span>{study.referenceLabel}</span>
+                            <FiArrowUpRight className="w-3.5 h-3.5 shrink-0" />
+                          </a>
+                        ) : null}
+                        {study.tags && study.tags.length > 0 && (
+                          <div className="flex flex-wrap gap-2">
+                            {study.tags.map((tag: string) => (
+                              <span
+                                key={tag}
+                                className="rounded-xl border border-border/50 bg-primary/5 px-3 py-1 text-xs font-medium text-secondary"
+                              >
+                                {tag}
+                              </span>
+                            ))}
+                          </div>
+                        )}
                       </div>
-                    )}
+                    ) : null}
                   </article>
                 ))}
               </div>
+
+              {pageData.caseStudies.ndaNote && (
+                <p className="mt-6 text-xs text-secondary leading-relaxed">
+                  {pageData.caseStudies.ndaNote}
+                </p>
+              )}
             </div>
           </section>
         )}

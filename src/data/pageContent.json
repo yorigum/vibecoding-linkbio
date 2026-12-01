@@ -64,6 +64,7 @@
       "eyebrow": "Featured Case Studies",
       "title": "Selected Engineering Work",
       "subtitle": "Real production systems I helped architect and ship across automotive retail, after-sales, and fintech.",
+      "ndaNote": "Internal enterprise codebases are protected by NDA; architecture walkthroughs are available during technical interviews.",
       "labels": {
         "problem": "Context",
         "architecture": "What I Built",
@@ -76,6 +77,8 @@
           "problem": "Dealer sales and after-sales workshop teams across Astra's network rely on mobile workflows in the field and service bay, requiring location tools and on-site document printing across varied thermal printer models.",
           "architecture": "Built core Kotlin and Jetpack Compose UI modules, integrated maps workflows for field operations, and authored an internal Android printer library supporting ZPL, ESC/POS, and CPCL command sets.",
           "outcome": "Supports daily sales and workshop operations across Astra's dealer network. The Salesman App received the Asian Technology Excellence Award for operational productivity and customer experience.",
+          "referenceLabel": "Asian Business Review: Astra Award Coverage",
+          "referenceHref": "https://asianbusinessreview.com/event-news/astra-wins-2-accolades-asian-technology-excellence-awards",
           "tags": ["Kotlin", "Jetpack Compose", "Clean Architecture", "Maps", "ZPL / ESC/POS / CPCL"]
         },
         {
@@ -84,6 +87,8 @@
           "problem": "Digital lending and payment flows require accurate Know Your Customer (KYC) verification and stable mobile transactions under strict financial regulations.",
           "architecture": "Engineered and maintained the mobile KYC verification flow and P2P transaction features in Kotlin on Android, alongside Swift feature enhancements and bug fixes on iOS.",
           "outcome": "Improved onboarding reliability and resolved critical crash paths across production Android and iOS releases.",
+          "referenceLabel": "Ezeelink on Apple App Store",
+          "referenceHref": "https://apps.apple.com/us/app/ezeelink/id1009099732",
           "tags": ["Kotlin", "Swift", "KYC Verification", "Fintech", "REST APIs"]
         }
       ]
@@ -131,7 +136,8 @@
           "achievements": [
             "Contributed to Astra's Salesman (Sales) and Workshop (After-Sales) mobile apps, with the Salesman App winning the Asian Technology Excellence Award.",
             "Built an internal mobile printer integration library supporting multiple command protocols (ZPL, ESC/POS, CPCL) for field receipt and document printing.",
-            "Implemented maps integration and Jetpack Compose UI modules backed by Clean Architecture and Hilt dependency injection."
+            "Implemented maps integration and Jetpack Compose UI modules backed by Clean Architecture and Hilt dependency injection.",
+            "Managed Azure Git workflows, CI/CD build and publish pipelines, Gradle build optimization, and Firebase Crashlytics monitoring alongside Jira and Confluence."
           ]
         },
         {
@@ -244,6 +250,7 @@
       "eyebrow": "Studi Kasus Pilihan",
       "title": "Karya Rekayasa Pilihan",
       "subtitle": "Sistem produksi yang saya rancang dan kembangkan untuk operasional otomotif dan fintech.",
+      "ndaNote": "Kode sumber aplikasi internal dilindungi NDA; pembahasan arsitektur tersedia saat sesi wawancara teknis.",
       "labels": {
         "problem": "Konteks",
         "architecture": "Yang Saya Bangun",
@@ -256,6 +263,8 @@
           "problem": "Tim penjualan dan bengkel (after-sales) di jaringan dealer Astra membutuhkan alur kerja mobile di lapangan, termasuk fitur peta dan cetak dokumen di tempat pada berbagai model printer termal.",
           "architecture": "Mengembangkan modul UI Kotlin dan Jetpack Compose, mengintegrasikan alur peta untuk operasional lapangan, serta membangun pustaka internal Android untuk perintah printer ZPL, ESC/POS, dan CPCL.",
           "outcome": "Mendukung operasional harian tim penjualan dan bengkel di jaringan dealer Astra. Aplikasi Salesman meraih penghargaan Asian Technology Excellence Award.",
+          "referenceLabel": "Liputan Asian Business Review: Penghargaan Astra",
+          "referenceHref": "https://asianbusinessreview.com/event-news/astra-wins-2-accolades-asian-technology-excellence-awards",
           "tags": ["Kotlin", "Jetpack Compose", "Clean Architecture", "Maps", "ZPL / ESC/POS / CPCL"]
         },
         {
@@ -264,6 +273,8 @@
           "problem": "Layanan pinjaman digital dan transaksi keuangan menuntut proses verifikasi identitas (KYC) yang akurat serta stabilitas transaksi sesuai regulasi.",
           "architecture": "Mengembangkan dan memelihara alur verifikasi KYC serta fitur transaksi P2P dengan Kotlin di Android, sekaligus menangani peningkatan fitur dan perbaikan bug Swift di iOS.",
           "outcome": "Menjaga keandalan proses onboarding KYC dan kestabilan rilis produksi di Android maupun iOS.",
+          "referenceLabel": "Ezeelink di Apple App Store",
+          "referenceHref": "https://apps.apple.com/us/app/ezeelink/id1009099732",
           "tags": ["Kotlin", "Swift", "Sistem KYC", "Fintech", "REST API"]
         }
       ]
@@ -311,7 +322,8 @@
           "achievements": [
             "Berkontribusi pada aplikasi Salesman (penjualan) dan Workshop (purnajual) Astra, dengan Salesman App meraih penghargaan Asian Technology Excellence Award.",
             "Membangun pustaka internal integrasi printer mobile yang mendukung protokol ZPL, ESC/POS, dan CPCL untuk pencetakan dokumen di lapangan.",
-            "Mengimplementasikan integrasi peta serta modul UI Jetpack Compose berbasis Clean Architecture dan Hilt."
+            "Mengimplementasikan integrasi peta serta modul UI Jetpack Compose berbasis Clean Architecture dan Hilt.",
+            "Mengelola alur kerja Git di Azure, pipeline CI/CD untuk build dan rilis, optimasi build Gradle, serta pemantauan Firebase Crashlytics bersama Jira dan Confluence."
           ]
         },
         {

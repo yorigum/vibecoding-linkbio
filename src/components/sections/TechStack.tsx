@@ -53,22 +53,28 @@ export function TechStack({ className, id = "stack", lang = "en" }: TechStackPro
         { name: "Printer SDK", detail: "ZPL, ESC/POS, CPCL" },
         { name: "Maps & Location", detail: "Field routing & tracking" },
         { name: "Room & GraphQL", detail: "Offline cache & Apollo sync" },
-        { name: "Retrofit & Firebase", detail: "REST, FCM, Crashlytics" },
+        { name: "Retrofit & Firebase", detail: "REST, Crashlytics, FCM" },
       ],
     },
     {
       category: lang === "id" ? "Alur Kerja" : "Engineering Workflow",
-      headline: lang === "id" ? "Perkakas & Perangkat Kerja" : "Tooling & Hardware",
+      headline: "VCS, CI/CD & Tooling",
       description:
         lang === "id"
-          ? "Profiling performa, kolaborasi desain sistem, serta perangkat kerja harian untuk build Android skala besar."
-          : "Performance profiling, design-system collaboration, and daily hardware for large Android builds.",
+          ? "Alur kerja Git di Azure, pipeline rilis CI/CD, optimasi build Gradle, dan perkakas harian Android."
+          : "Azure Git workflows, CI/CD release pipelines, Gradle build optimization, and daily Android tooling.",
       icon: <LuWorkflow className="w-5 h-5 text-link" />,
       items: [
-        { name: "Android Studio", detail: "Profiler, Layout Inspector" },
-        { name: "Figma & Jira", detail: "Design systems & Agile sprints" },
-        { name: "Legion 5 Pro", detail: "Ryzen 7 5800H, 32GB RAM" },
-        { name: "ThinkPad Workstation", detail: "Linux & Enterprise testing" },
+        { name: "VCS & CI/CD", detail: "Azure Repos & Pipelines" },
+        {
+          name: "Gradle Optimization",
+          detail: lang === "id" ? "Build cache & konfigurasi modular" : "Build cache & modular config",
+        },
+        { name: "Android Studio & Postman", detail: "Profiler, Layout Inspector & API" },
+        {
+          name: "Jira, Confluence & Crashlytics",
+          detail: lang === "id" ? "Sprint, dokumentasi & analitik crash" : "Sprints, docs & crash analytics",
+        },
       ],
     },
   ];

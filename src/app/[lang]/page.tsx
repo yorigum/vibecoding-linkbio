@@ -68,7 +68,10 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
       "Google Maps SDK Integration",
       "Thermal Printer Protocols (ZPL, ESC/POS, CPCL)",
       "Fintech KYC Systems",
-      "Mobile Architecture"
+      "Mobile Architecture",
+      "CI/CD Pipelines",
+      "Gradle Build Optimization",
+      "Firebase Crashlytics"
     ]
   };
 
