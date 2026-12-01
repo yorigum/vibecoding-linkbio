@@ -1,97 +1,105 @@
 "use client";
 
 import { Container } from "@/components/layout/Container";
-import { Card } from "@/components/ui/Card";
-import { FiCode, FiLayers, FiCloud } from "react-icons/fi";
 import { motion } from "motion/react";
 import { cn } from "@/lib/cn";
+import { FiCpu, FiLayers, FiShield, FiCheckCircle } from "react-icons/fi";
 
 export interface FeatureItem {
   title: string;
   description: string;
-  icon: "code" | "layers" | "cloud";
+  icon?: string;
+  highlights?: string[];
 }
 
 export interface FeaturesProps {
   className?: string;
   id?: string;
+  eyebrow?: string;
   title?: string;
   subtitle?: string;
   items?: FeatureItem[];
 }
 
-function iconFor(key: FeatureItem["icon"]) {
-  switch (key) {
+function renderIcon(icon?: string) {
+  switch (icon) {
     case "code":
-      return FiCode;
-    case "layers":
-      return FiLayers;
+      return <FiCpu className="w-5 h-5 text-link" />;
     case "cloud":
-      return FiCloud;
+      return <FiShield className="w-5 h-5 text-link" />;
+    case "layers":
     default:
-      return FiCode;
+      return <FiLayers className="w-5 h-5 text-link" />;
   }
 }
 
 export function Features({
   className,
   id = "services",
-  title = "Services built for speed",
-  subtitle = "Clean, maintainable Android code that ships.",
-  items = [
-    {
-      title: "Modern Android Stack",
-      description: "Kotlin, Jetpack Compose, Coroutines and Flow for high-performance UI.",
-      icon: "code",
-    },
-    {
-      title: "Architecture",
-      description: "MVVM/MVI and Clean Architecture that stays testable and modular.",
-      icon: "layers",
-    },
-    {
-      title: "Backend Integration",
-      description: "Firebase, REST and GraphQL for real-time data driven apps.",
-      icon: "cloud",
-    },
-  ],
+  eyebrow = "Core Engineering",
+  title = "What I Build on Android",
+  subtitle = "Practical mobile architecture focused on modular code, responsive Compose UI, and hardware or location integrations.",
+  items = [],
 }: FeaturesProps) {
+  if (!items || items.length === 0) return null;
+
   return (
-    <section id={id} className={cn("py-16 sm:py-24", className)}>
+    <section id={id} className={cn("scroll-mt-24 py-16 sm:py-24", className)}>
       <Container>
         <motion.header
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 0, y: 16 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="max-w-2xl"
+          className="max-w-2xl mb-12"
         >
+          <p className="text-xs font-semibold tracking-wider uppercase text-link mb-2">{eyebrow}</p>
           <h2 className="text-3xl font-bold tracking-tight text-primary sm:text-4xl">
             {title}
           </h2>
-          <p className="mt-4 text-base text-secondary">{subtitle}</p>
+          <p className="mt-4 text-base text-secondary leading-relaxed">{subtitle}</p>
         </motion.header>
 
-        <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-          {items.map((item) => {
-            const Icon = iconFor(item.icon);
-            return (
-              <motion.div
-                key={item.title}
-                initial={{ opacity: 0, y: 24 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.6 }}
-              >
-                <Card
-                  className="p-7 h-full"
-                  title={item.title}
-                  description={item.description}
-                  icon={Icon}
-                />
-              </motion.div>
-            );
-          })}
+        <div className="divide-y divide-border/60 border-y border-border/60">
+          {items.map((pillar) => (
+            <motion.div
+              key={pillar.title}
+              initial={{ opacity: 0, y: 16 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.5 }}
+              className="py-8 sm:py-10 grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-start"
+            >
+              <div className="lg:col-span-5 flex items-start gap-4">
+                <div className="p-3 rounded-xl bg-primary/5 text-link shrink-0">
+                  {renderIcon(pillar.icon)}
+                </div>
+                <h3 className="text-xl font-bold tracking-tight text-primary pt-1.5">
+                  {pillar.title}
+                </h3>
+              </div>
+
+              <div className="lg:col-span-7 space-y-4">
+                <p className="text-sm sm:text-base leading-relaxed text-secondary">
+                  {pillar.description}
+                </p>
+
+                {pillar.highlights && pillar.highlights.length > 0 && (
+                  <ul className="flex flex-wrap gap-2.5 list-none">
+                    {pillar.highlights.map((h, i) => (
+                      <li
+                        key={i}
+                        className="inline-flex items-center gap-2 rounded-xl border border-border/50 bg-card px-3 py-1.5 text-xs text-secondary"
+                      >
+                        <FiCheckCircle className="w-3.5 h-3.5 text-link shrink-0" />
+                        <span>{h}</span>
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </div>
+            </motion.div>
+          ))}
         </div>
       </Container>
     </section>

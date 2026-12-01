@@ -1,38 +1,33 @@
-import { MetadataRoute } from "next";
+import type { MetadataRoute } from "next";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://yorigum.xyz";
+  const lastModified = new Date();
 
-  // List of locales we support
-  const locales = ["en", "id"];
-  
-  // Create entries for each locale and each core section
-  const entries = locales.flatMap((lang) => [
+  return [
     {
-      url: `${baseUrl}/${lang}`,
-      lastModified: new Date(),
-      changeFrequency: "monthly" as const,
+      url: `${baseUrl}/en`,
+      lastModified,
+      changeFrequency: "monthly",
       priority: 1,
+      alternates: {
+        languages: {
+          en: `${baseUrl}/en`,
+          id: `${baseUrl}/id`,
+        },
+      },
     },
     {
-      url: `${baseUrl}/${lang}/#portfolio`,
-      lastModified: new Date(),
-      changeFrequency: "monthly" as const,
-      priority: 0.8,
+      url: `${baseUrl}/id`,
+      lastModified,
+      changeFrequency: "monthly",
+      priority: 0.9,
+      alternates: {
+        languages: {
+          en: `${baseUrl}/en`,
+          id: `${baseUrl}/id`,
+        },
+      },
     },
-    {
-      url: `${baseUrl}/${lang}/#career`,
-      lastModified: new Date(),
-      changeFrequency: "monthly" as const,
-      priority: 0.7,
-    },
-    {
-      url: `${baseUrl}/${lang}/#studio`,
-      lastModified: new Date(),
-      changeFrequency: "monthly" as const,
-      priority: 0.6,
-    },
-  ]);
-
-  return entries;
+  ];
 }

@@ -2,345 +2,373 @@
   "en": {
     "meta": {
       "name": "Yohanes Rizky Gumilir",
-      "handle": "Yoriworks",
+      "handle": "yorigum",
+      "roleTitle": "Android Mobile Developer • Jakarta",
+      "seoTitle": "Yohanes Rizky Gumilir | Android Mobile Developer",
+      "seoDescription": "Android Mobile Developer in Jakarta building Kotlin, Jetpack Compose, and Clean Architecture apps for Astra Salesman & Workshop, fintech KYC, and mobile printing.",
       "email": "yoriworks@gmail.com",
       "linkedin": "https://linkedin.com/in/yorigum",
       "website": "https://yorigum.xyz",
-      "location": "Jakarta, Indonesia"
+      "location": "Jakarta, Indonesia",
+      "navCtaLabel": "Hire Me",
+      "navCtaHref": "#cta"
     },
     "hero": {
-      "headline": "Scalable Architecture,\nMaintainable Mobile Apps",
-      "subtitle": "I'm Yohanes Rizky, an Android Developer specializing in Kotlin, Jetpack Compose, and enterprise-grade mobile architecture.",
-      "primaryCtaLabel": "See the tech stack",
-      "primaryCtaHref": "#services",
-      "secondaryCtaLabel": "See selected work",
-      "secondaryCtaHref": "#portfolio"
+      "headline": "Android Mobile Developer\nfor Production Mobile Apps",
+      "subtitle": "I build maintainable Android apps with Kotlin, Jetpack Compose, and Clean Architecture. At Astra/AGIT, I ship the Salesman and Workshop dealer apps, maps workflows, and an internal multi-protocol mobile printer library.",
+      "primaryCtaLabel": "View Case Studies",
+      "primaryCtaHref": "#case-studies",
+      "secondaryCtaLabel": "Explore Tech Stack",
+      "secondaryCtaHref": "#stack"
     },
     "features": {
       "id": "services",
-      "title": "Built for Performance & Scalability",
-      "subtitle": "I focus on writing clean, maintainable code that drives business growth.",
+      "eyebrow": "Core Engineering",
+      "title": "What I Build on Android",
+      "subtitle": "Practical mobile architecture focused on modular code, responsive Compose UI, and hardware or location integrations.",
       "items": [
         {
-          "title": "Modern Android Stack",
-          "description": "Expert-level implementation of Kotlin, Jetpack Compose, Coroutines, and Flow for high-performance UI and state management.",
-          "icon": "code"
+          "title": "Modular Clean Architecture",
+          "description": "Separating presentation, domain, and data modules so multiple squads can ship features in parallel with testable business logic.",
+          "icon": "layers",
+          "highlights": [
+            "MVI / MVVM unidirectional state flow",
+            "Multi-module Gradle boundaries",
+            "Hilt and Koin dependency injection"
+          ]
         },
         {
-          "title": "Architecture & Clean Code",
-          "description": "Implementing MVVM/MVI patterns and Clean Architecture to ensure codebases are testable, modular, and easy to scale.",
-          "icon": "layers"
+          "title": "Jetpack Compose UI Systems",
+          "description": "Building reusable Compose screens and shared design-system components with predictable state hoisting.",
+          "icon": "code",
+          "highlights": [
+            "Adaptive layouts across phone and tablet",
+            "Design-token and theme consistency",
+            "Incremental XML-to-Compose migration"
+          ]
         },
         {
-          "title": "Backend Integration",
-          "description": "Connects Firebase and Firestore, REST APIs, and GraphQL to power real-time data driven applications.",
-          "icon": "cloud"
+          "title": "Hardware, Maps & Offline Sync",
+          "description": "Integrating field-ready device capabilities including mobile thermal printers, maps, and local-first Room persistence.",
+          "icon": "cloud",
+          "highlights": [
+            "Printer commands: ZPL, ESC/POS, CPCL",
+            "Maps and location tracking workflows",
+            "Room caching and GraphQL / REST sync"
+          ]
         }
       ]
     },
-    "howItWorks": {
-      "title": "My Development Process",
-      "subtitle": "Turning complex business requirements into elegant mobile solutions.",
-      "steps": [
+    "caseStudies": {
+      "id": "case-studies",
+      "eyebrow": "Featured Case Studies",
+      "title": "Selected Engineering Work",
+      "subtitle": "Real production systems I helped architect and ship across automotive retail, after-sales, and fintech.",
+      "ndaNote": "Internal enterprise codebases are protected by NDA; architecture walkthroughs are available during technical interviews.",
+      "labels": {
+        "problem": "Context",
+        "architecture": "What I Built",
+        "outcome": "Outcome"
+      },
+      "items": [
         {
-          "title": "Architectural Design",
-          "body": "Defining the data flow, dependency injection (Hilt/Koin), and modular structure before writing the first line of code."
+          "title": "Astra Salesman & Workshop Apps",
+          "domain": "Automotive Sales & After-Sales • PT. AGIT",
+          "problem": "Dealer sales and after-sales workshop teams across Astra's network rely on mobile workflows in the field and service bay, requiring location tools and on-site document printing across varied thermal printer models.",
+          "architecture": "Built core Kotlin and Jetpack Compose UI modules, integrated maps workflows for field operations, and authored an internal Android printer library supporting ZPL, ESC/POS, and CPCL command sets.",
+          "outcome": "Supports daily sales and workshop operations across Astra's dealer network. The Salesman App received the Asian Technology Excellence Award for operational productivity and customer experience.",
+          "referenceLabel": "Asian Business Review: Astra Award Coverage",
+          "referenceHref": "https://asianbusinessreview.com/event-news/astra-wins-2-accolades-asian-technology-excellence-awards",
+          "tags": ["Kotlin", "Jetpack Compose", "Clean Architecture", "Maps", "ZPL / ESC/POS / CPCL"]
         },
         {
-          "title": "Iterative Development",
-          "body": "Building features with Jetpack Compose using a design-system-first approach, ensuring UI consistency and performance."
-        },
-        {
-          "title": "Testing & CI/CD",
-          "body": "Writing Unit and Instrumented tests while automating the deployment pipeline for faster, more reliable releases."
-        }
-      ]
-    },
-    "portfolio": {
-      "title": "Selected Projects",
-      "subtitle": "A look at the enterprise and specialized applications I've engineered.",
-      "projects": [
-        {
-          "title": "Porta Sancta Journey",
-          "description": "A high-traffic pilgrimage app built with Kotlin and Firestore, featuring offline-first capabilities and real-time location tracking.",
-          "href": "#",
-          "image": "https://images.pexels.com/photos/3729557/pexels-photo-3729557.jpeg"
-        },
-        {
-          "title": "Astra Enterprise Ecosystem",
-          "description": "Core module development for Astra’s internal mobile suite, focusing on modularization and reducing build times by 30%.",
-          "href": "#",
-          "image": "https://images.pexels.com/photos/1181244/pexels-photo-1181244.jpeg"
-        },
-        {
-          "title": "Clean Architecture Template",
-          "description": "A refined open-source starter kit for Jetpack Compose apps utilizing MVI, Hilt, and Coroutines Flow.",
-          "href": "https://github.com/yorigum",
-          "image": "https://images.pexels.com/photos/1779487/pexels-photo-1779487.jpeg"
+          "title": "Fintech KYC & P2P Lending Platform",
+          "domain": "P2P Fintech • Ezeelink Indonesia",
+          "problem": "Digital lending and payment flows require accurate Know Your Customer (KYC) verification and stable mobile transactions under strict financial regulations.",
+          "architecture": "Engineered and maintained the mobile KYC verification flow and P2P transaction features in Kotlin on Android, alongside Swift feature enhancements and bug fixes on iOS.",
+          "outcome": "Improved onboarding reliability and resolved critical crash paths across production Android and iOS releases.",
+          "referenceLabel": "Ezeelink on Apple App Store",
+          "referenceHref": "https://apps.apple.com/us/app/ezeelink/id1009099732",
+          "tags": ["Kotlin", "Swift", "KYC Verification", "Fintech", "REST APIs"]
         }
       ]
     },
     "devTools": {
       "id": "devtools",
       "title": "Developer Tools",
-      "subtitle": "Open-source utilities and tools I've built to solve real-world problems.",
+      "subtitle": "Utilities built from real mobile printing work.",
       "tools": [
         {
           "title": "ZEScra",
-          "description": "A comprehensive suite for ESC/POS and ZPL printer language development.",
+          "description": "Web utility for testing and debugging ESC/POS and ZPL thermal printer commands without needing a physical device at your desk.",
           "href": "/tools/zescra",
           "icon": "printer"
         }
       ]
     },
     "studio": {
-      "title": "Open Source & Contributions",
-      "subtitle": "Giving back to the Android community through libraries and knowledge sharing.",
+      "title": "Technical Writing",
+      "subtitle": "Notes on engineering workflows, developer productivity, and creative audio.",
       "items": [
         {
-          "title": "Unlocking Productive Potential with Comet: Inside My Favorite AI-Powered Research & Productivity\u2026",
-          "body": "Unlocking Productive Potential with Comet: Inside My Favorite AI-Powered Research & Productivity Tool. A Developer\u2019s D...",
+          "title": "Unlocking Productive Potential with Comet: Inside My Favorite AI-Powered Research & Productivity",
+          "body": "Notes on speeding up technical research, specification synthesis, and everyday engineering workflows.",
           "href": "https://medium.com/@yohanesrizky/unlocking-productive-potential-with-comet-inside-my-favorite-ai-powered-research-productivity-1dcc1b3aa809",
           "image": "https://cdn-images-1.medium.com/max/1024/0*zFbje3Is0nrEcwiJ"
         },
         {
           "title": "Why Sound is the Soul of Your Creative Project (and How to Get It Perfect)",
-          "body": "Photo by Matthew Moloney on UnsplashIn today\u2019s content-saturated digital age \u2014 from captivating podcasts to viral YouTub...",
+          "body": "Perspective on sound design and audio branding from years of independent music production.",
           "href": "https://medium.com/@yohanesrizky/why-sound-is-the-soul-of-your-creative-project-and-how-to-get-it-perfect-ec9c76e0ce03",
           "image": "https://cdn-images-1.medium.com/max/1024/0*uRacI-6cGKWJM08x"
         }
       ]
     },
     "career": {
-      "title": "Career Timeline",
-      "subtitle": "My professional journey in mobile development and software engineering.",
+      "title": "Professional Experience",
+      "subtitle": "Android and mobile engineering roles across enterprise automotive, fintech, and property systems.",
       "roles": [
         {
-          "company": "PT. Astra Graphia Information Technology (AGIT)",
-          "role": "Mobile Developer",
-          "period": "June 2022 - Present (3 years 10 months)",
-          "location": "Jakarta, Jakarta Raya, Indonesia",
+          "company": "PT. Astra Graphia Information Technology (AGIT) · Astra International",
+          "role": "Android Mobile Developer",
+          "period": "June 2022 - Present",
+          "location": "Jakarta Selatan, Indonesia",
           "achievements": [
-            "Significantly contributed to the Salesman App, a key component of Astra's frontliner mobile solutions, which received an Asian Technology Excellence Award for its impact on operational productivity and customer experience in the automotive sector.",
-            "Developed and refined the user interface for key sections of the Salesman App using Kotlin and Jetpack Compose, focusing on enhancing user experience and contributing to an accelerated development lifecycle for faster feature delivery."
+            "Contributed to Astra's Salesman (Sales) and Workshop (After-Sales) mobile apps, with the Salesman App winning the Asian Technology Excellence Award.",
+            "Built an internal mobile printer integration library supporting multiple command protocols (ZPL, ESC/POS, CPCL) for field receipt and document printing.",
+            "Implemented maps integration and Jetpack Compose UI modules backed by Clean Architecture and Hilt dependency injection.",
+            "Managed Azure Git workflows, CI/CD build and publish pipelines, Gradle build optimization, and Firebase Crashlytics monitoring alongside Jira and Confluence."
           ]
         },
         {
-          "company": "PT Astra International Tbk",
-          "role": "Mobile Application Developer",
-          "period": "June 2022 - Present (3 years 10 months)",
-          "location": "Jakarta Raya, Indonesia",
-          "achievements": []
-        },
-        {
           "company": "Ezeelink Indonesia",
-          "role": "iOS App Developer",
-          "period": "December 2021 - June 2022 (7 months)",
+          "role": "Mobile Application Developer (Android & iOS)",
+          "period": "Feb 2020 - June 2022",
           "location": "Jakarta, Indonesia",
           "achievements": [
-            "Led bug fixing and feature enhancements for iOS applications using Swift, ensuring optimal performance and user satisfaction.",
-            "Collaborated closely with the Product Team to align on app functionalities and implement effective solutions."
+            "Built and maintained KYC verification flows and P2P fintech mobile features in Kotlin on Android.",
+            "Handled Swift iOS feature enhancements and production bug fixes in close collaboration with the Product team."
           ]
         },
         {
-          "company": "Ezeelink Indonesia",
-          "role": "Android Developer",
-          "period": "October 2020 - November 2021 (1 year 2 months)",
-          "location": "Jakarta, Jakarta Raya, Indonesia",
-          "achievements": [
-            "Maintained and enhanced features for a P2P fintech mobile application on Android using Kotlin, improving functionality and user engagement.",
-            "Addressed and resolved critical issues to ensure app reliability and performance."
-          ]
-        },
-        {
-          "company": "Ezeelink Indonesia",
+          "company": "Batavianet",
           "role": "Software Engineer",
-          "period": "February 2020 - October 2020 (9 months)",
-          "location": "Jakarta",
-          "achievements": []
+          "period": "Dec 2018 - Feb 2020",
+          "location": "Jakarta, Indonesia",
+          "achievements": [
+            "Developed core modules for an enterprise Sales Property platform with unit tests and technical documentation."
+          ]
         }
+      ]
+    },
+    "education": {
+      "title": "Education & Certifications",
+      "degree": "Bachelor of Computer Engineering (S.T.)",
+      "institution": "Universitas Atma Jaya Yogyakarta (UAJY)",
+      "period": "2014 - 2018",
+      "thesis": "E-Commerce User Activity Evaluation based on Cognitive Load Perspective",
+      "certifications": [
+        "Clean Architecture & SOLID Principles for Android in Kotlin",
+        "Jetpack Compose Modern App Development",
+        "Certified Secure Computer User V2 (CSCU)"
       ]
     },
     "cta": {
       "id": "cta",
-      "title": "Ready to build your next Android app?",
-      "subtitle": "I am currently available for senior-level opportunities and architectural consulting in Jakarta or remotely.",
-      "primaryCtaLabel": "Hire Me",
-      "primaryCtaHref": "mailto:yoriworks@gmail.com?subject=Inquiry%20for%20Senior%20Android%20Developer",
+      "title": "Looking for an Android Mobile Developer?",
+      "subtitle": "Open to Android Mobile Developer roles, mobile architecture consulting, and technical leadership in Jakarta or remote.",
+      "primaryCtaLabel": "Email Me",
+      "primaryCtaHref": "mailto:yoriworks@gmail.com?subject=Android%20Engineering%20Inquiry%20%7C%20Yohanes%20Rizky%20Gumilir",
       "secondaryCtaLabel": "Connect on LinkedIn",
-      "secondaryCtaHref": "https://linkedin.com/in/yorigum"
+      "secondaryCtaHref": "https://linkedin.com/in/yorigum",
+      "copyEmailLabel": "Copy yoriworks@gmail.com",
+      "copiedLabel": "Email copied"
     }
   },
   "id": {
     "meta": {
       "name": "Yohanes Rizky Gumilir",
-      "handle": "Yoriworks",
+      "handle": "yorigum",
+      "roleTitle": "Android Mobile Developer • Jakarta",
+      "seoTitle": "Yohanes Rizky Gumilir | Android Mobile Developer",
+      "seoDescription": "Android Mobile Developer di Jakarta. Berpengalaman membangun aplikasi Kotlin, Jetpack Compose, dan Clean Architecture untuk Astra Salesman & Workshop, KYC fintech, serta integrasi printer mobile.",
       "email": "yoriworks@gmail.com",
       "linkedin": "https://linkedin.com/in/yorigum",
       "website": "https://yorigum.xyz",
-      "location": "Jakarta, Indonesia"
+      "location": "Jakarta, Indonesia",
+      "navCtaLabel": "Hubungi Saya",
+      "navCtaHref": "#cta"
     },
     "hero": {
-      "headline": "Arsitektur Skalabel,\nAplikasi Mobile yang Mudah Dirawat",
-      "subtitle": "Saya Yohanes Rizky, Pengembang Android Senior dengan spesialisasi Kotlin, Jetpack Compose, dan arsitektur mobile tingkat enterprise.",
-      "primaryCtaLabel": "Lihat stack teknologi",
-      "primaryCtaHref": "#services",
-      "secondaryCtaLabel": "Lihat proyek pilihan",
-      "secondaryCtaHref": "#portfolio"
+      "headline": "Android Mobile Developer\nuntuk Aplikasi Mobile Enterprise",
+      "subtitle": "Saya membangun aplikasi Android dengan Kotlin, Jetpack Compose, dan Clean Architecture. Di Astra/AGIT, saya mengembangkan aplikasi Salesman dan Workshop, integrasi peta, serta pustaka internal printer mobile.",
+      "primaryCtaLabel": "Lihat Studi Kasus",
+      "primaryCtaHref": "#case-studies",
+      "secondaryCtaLabel": "Lihat Stack Teknologi",
+      "secondaryCtaHref": "#stack"
     },
     "features": {
       "id": "services",
-      "title": "Dibangun untuk Performa & Skalabilitas",
-      "subtitle": "Saya fokus pada penulisan kode yang bersih, mudah dikelola dan mendorong pertumbuhan bisnis.",
+      "eyebrow": "Fokus Rekayasa",
+      "title": "Yang Saya Bangun di Android",
+      "subtitle": "Arsitektur mobile yang terstruktur, UI Jetpack Compose yang responsif, serta integrasi perangkat keras dan peta.",
       "items": [
         {
-          "title": "Stack Android Modern",
-          "description": "Implementasi tingkat ahli untuk Kotlin, Jetpack Compose, Coroutines, dan Flow untuk UI berkinerja tinggi dan manajemen status.",
-          "icon": "code"
+          "title": "Clean Architecture Modular",
+          "description": "Memisahkan lapisan presentasi, domain, dan data agar beberapa tim dapat merilis fitur paralel dengan logika bisnis yang mudah diuji.",
+          "icon": "layers",
+          "highlights": [
+            "Aliran data searah MVI / MVVM",
+            "Batas modul Gradle yang jelas",
+            "Injeksi dependensi dengan Hilt dan Koin"
+          ]
         },
         {
-          "title": "Arsitektur & Clean Code",
-          "description": "Mengimplementasikan pola MVVM/MVI dan Clean Architecture untuk memastikan kode dapat diuji, modular, dan mudah diskalakan.",
-          "icon": "layers"
+          "title": "Sistem UI Jetpack Compose",
+          "description": "Menyusun layar Compose yang dapat dipakai ulang beserta komponen desain sistem dengan state hoisting yang rapi.",
+          "icon": "code",
+          "highlights": [
+            "Tata letak adaptif untuk ponsel dan tablet",
+            "Konsistensi token desain dan tema",
+            "Migrasi bertahap dari XML ke Compose"
+          ]
         },
         {
-          "title": "Integrasi Backend",
-          "description": "Menghubungkan Firebase dan Firestore, REST API, dan GraphQL.",
-          "icon": "cloud"
+          "title": "Perangkat Keras, Peta & Sinkronisasi",
+          "description": "Mengintegrasikan kebutuhan aplikasi lapangan mulai dari printer termal mobile, peta, hingga penyimpanan lokal Room.",
+          "icon": "cloud",
+          "highlights": [
+            "Protokol printer: ZPL, ESC/POS, CPCL",
+            "Alur peta dan pelacakan lokasi",
+            "Cache Room serta sinkronisasi GraphQL / REST"
+          ]
         }
       ]
     },
-    "howItWorks": {
-      "title": "Proses Pengembangan Saya",
-      "subtitle": "Mengubah persyaratan bisnis yang kompleks menjadi solusi mobile yang elegan.",
-      "steps": [
+    "caseStudies": {
+      "id": "case-studies",
+      "eyebrow": "Studi Kasus Pilihan",
+      "title": "Karya Rekayasa Pilihan",
+      "subtitle": "Sistem produksi yang saya rancang dan kembangkan untuk operasional otomotif dan fintech.",
+      "ndaNote": "Kode sumber aplikasi internal dilindungi NDA; pembahasan arsitektur tersedia saat sesi wawancara teknis.",
+      "labels": {
+        "problem": "Konteks",
+        "architecture": "Yang Saya Bangun",
+        "outcome": "Hasil"
+      },
+      "items": [
         {
-          "title": "Desain Arsitektur",
-          "body": "Mendefinisikan aliran data, injeksi dependensi (Hilt/Koin), dan struktur modular sebelum menulis kode."
+          "title": "Aplikasi Astra Salesman & Workshop",
+          "domain": "Penjualan & Purnajual Otomotif • PT. AGIT",
+          "problem": "Tim penjualan dan bengkel (after-sales) di jaringan dealer Astra membutuhkan alur kerja mobile di lapangan, termasuk fitur peta dan cetak dokumen di tempat pada berbagai model printer termal.",
+          "architecture": "Mengembangkan modul UI Kotlin dan Jetpack Compose, mengintegrasikan alur peta untuk operasional lapangan, serta membangun pustaka internal Android untuk perintah printer ZPL, ESC/POS, dan CPCL.",
+          "outcome": "Mendukung operasional harian tim penjualan dan bengkel di jaringan dealer Astra. Aplikasi Salesman meraih penghargaan Asian Technology Excellence Award.",
+          "referenceLabel": "Liputan Asian Business Review: Penghargaan Astra",
+          "referenceHref": "https://asianbusinessreview.com/event-news/astra-wins-2-accolades-asian-technology-excellence-awards",
+          "tags": ["Kotlin", "Jetpack Compose", "Clean Architecture", "Maps", "ZPL / ESC/POS / CPCL"]
         },
         {
-          "title": "Pengembangan Teritegrasi",
-          "body": "Membangun fitur dengan Jetpack Compose memastikan UI yang konsisten dan performa tinggi."
-        },
-        {
-          "title": "Pengujian & CI/CD",
-          "body": "Menulis pengujian Unit dan Instrumen serta mengotomatisasi deployment."
-        }
-      ]
-    },
-    "portfolio": {
-      "title": "Pilihan Proyek",
-      "subtitle": "Melihat aplikasi enterprise dan khusus yang pernah saya kerjakan.",
-      "projects": [
-        {
-          "title": "Porta Sancta Journey",
-          "description": "A high-traffic pilgrimage app built with Kotlin and Firestore, featuring offline-first capabilities and real-time location tracking.",
-          "href": "#",
-          "image": "https://images.pexels.com/photos/3729557/pexels-photo-3729557.jpeg"
-        },
-        {
-          "title": "Astra Enterprise Ecosystem",
-          "description": "Core module development for Astra’s internal mobile suite, focusing on modularization and reducing build times by 30%.",
-          "href": "#",
-          "image": "https://images.pexels.com/photos/1181244/pexels-photo-1181244.jpeg"
-        },
-        {
-          "title": "Clean Architecture Template",
-          "description": "A refined open-source starter kit for Jetpack Compose apps utilizing MVI, Hilt, and Coroutines Flow.",
-          "href": "https://github.com/yorigum",
-          "image": "https://images.pexels.com/photos/1779487/pexels-photo-1779487.jpeg"
+          "title": "Sistem KYC Fintech & Platform P2P",
+          "domain": "Fintech P2P • Ezeelink Indonesia",
+          "problem": "Layanan pinjaman digital dan transaksi keuangan menuntut proses verifikasi identitas (KYC) yang akurat serta stabilitas transaksi sesuai regulasi.",
+          "architecture": "Mengembangkan dan memelihara alur verifikasi KYC serta fitur transaksi P2P dengan Kotlin di Android, sekaligus menangani peningkatan fitur dan perbaikan bug Swift di iOS.",
+          "outcome": "Menjaga keandalan proses onboarding KYC dan kestabilan rilis produksi di Android maupun iOS.",
+          "referenceLabel": "Ezeelink di Apple App Store",
+          "referenceHref": "https://apps.apple.com/us/app/ezeelink/id1009099732",
+          "tags": ["Kotlin", "Swift", "Sistem KYC", "Fintech", "REST API"]
         }
       ]
     },
     "devTools": {
       "id": "devtools",
       "title": "Alat Pengembang",
-      "subtitle": "Utilitas dan alat open-source yang saya bangun untuk menyelesaikan masalah nyata.",
+      "subtitle": "Utilitas yang lahir dari pengalaman integrasi printer mobile.",
       "tools": [
         {
           "title": "ZEScra",
-          "description": "Suite komprehensif untuk pengembangan dan pengujian bahasa printer ESC/POS dan ZPL.",
+          "description": "Alat berbasis web untuk menguji dan men-debug perintah printer termal ESC/POS dan ZPL tanpa perlu perangkat fisik di meja kerja.",
           "href": "/tools/zescra",
           "icon": "printer"
         }
       ]
     },
     "studio": {
-      "title": "Kontribusi Open Source",
-      "subtitle": "Memberikan kembali kepada komunitas Android.",
+      "title": "Tulisan Teknis",
+      "subtitle": "Catatan seputar alur kerja rekayasa perangkat lunak, produktivitas, dan audio kreatif.",
       "items": [
         {
           "title": "Unlocking Productive Potential with Comet",
-          "body": "Unlocking Productive Potential with Comet: Inside My Favorite AI-Powered Research & Productivity Tool. A Developer\u2019s D...",
+          "body": "Catatan tentang mempercepat riset teknis, merangkum spesifikasi arsitektur, dan alur kerja rekayasa perangkat lunak.",
           "href": "https://medium.com/@yohanesrizky/unlocking-productive-potential-with-comet-inside-my-favorite-ai-powered-research-productivity-1dcc1b3aa809",
           "image": "https://cdn-images-1.medium.com/max/1024/0*zFbje3Is0nrEcwiJ"
         },
         {
           "title": "Why Sound is the Soul of Your Creative Project",
-          "body": "Photo by Matthew Moloney on UnsplashIn today\u2019s content-saturated digital age \u2014 from captivating podcasts to viral YouTub...",
+          "body": "Sudut pandang tentang desain suara dan audio branding dari pengalaman produksi musik independen.",
           "href": "https://medium.com/@yohanesrizky/why-sound-is-the-soul-of-your-creative-project-and-how-to-get-it-perfect-ec9c76e0ce03",
           "image": "https://cdn-images-1.medium.com/max/1024/0*uRacI-6cGKWJM08x"
         }
       ]
     },
     "career": {
-      "title": "Linimasa Karir",
-      "subtitle": "Perjalanan profesional saya.",
+      "title": "Pengalaman Profesional",
+      "subtitle": "Rekam jejak pengembangan aplikasi mobile Android di sektor otomotif enterprise, fintech, dan properti.",
       "roles": [
         {
-          "company": "PT. Astra Graphia Information Technology (AGIT)",
-          "role": "Mobile Developer",
-          "period": "Juni 2022 - Sekarang (3 tahun 10 bulan)",
-          "location": "Jakarta, Jakarta Raya, Indonesia",
+          "company": "PT. Astra Graphia Information Technology (AGIT) · Astra International",
+          "role": "Android Mobile Developer",
+          "period": "Juni 2022 - Sekarang",
+          "location": "Jakarta Selatan, Indonesia",
           "achievements": [
-            "Significantly contributed to the Salesman App, a key component of Astra's frontliner mobile solutions, which received an Asian Technology Excellence Award for its impact on operational productivity and customer experience in the automotive sector.",
-            "Developed and refined the user interface for key sections of the Salesman App using Kotlin and Jetpack Compose, focusing on enhancing user experience and contributing to an accelerated development lifecycle for faster feature delivery."
+            "Berkontribusi pada aplikasi Salesman (penjualan) dan Workshop (purnajual) Astra, dengan Salesman App meraih penghargaan Asian Technology Excellence Award.",
+            "Membangun pustaka internal integrasi printer mobile yang mendukung protokol ZPL, ESC/POS, dan CPCL untuk pencetakan dokumen di lapangan.",
+            "Mengimplementasikan integrasi peta serta modul UI Jetpack Compose berbasis Clean Architecture dan Hilt.",
+            "Mengelola alur kerja Git di Azure, pipeline CI/CD untuk build dan rilis, optimasi build Gradle, serta pemantauan Firebase Crashlytics bersama Jira dan Confluence."
           ]
         },
         {
-          "company": "PT Astra International Tbk",
-          "role": "Mobile Application Developer",
-          "period": "Juni 2022 - Sekarang (3 tahun 10 bulan)",
-          "location": "Jakarta Raya, Indonesia",
-          "achievements": []
-        },
-        {
           "company": "Ezeelink Indonesia",
-          "role": "iOS App Developer",
-          "period": "Desember 2021 - Juni 2022 (7 bulan)",
+          "role": "Mobile Application Developer (Android & iOS)",
+          "period": "Februari 2020 - Juni 2022",
           "location": "Jakarta, Indonesia",
           "achievements": [
-            "Led bug fixing and feature enhancements for iOS applications using Swift, ensuring optimal performance and user satisfaction.",
-            "Collaborated closely with the Product Team to align on app functionalities and implement effective solutions."
+            "Mengembangkan dan memelihara sistem verifikasi KYC serta fitur aplikasi fintech P2P dengan Kotlin di Android.",
+            "Menangani pengembangan fitur dan perbaikan bug aplikasi iOS dengan Swift bersama tim Produk."
           ]
         },
         {
-          "company": "Ezeelink Indonesia",
-          "role": "Android Developer",
-          "period": "Oktober 2020 - November 2021 (1 tahun 2 bulan)",
-          "location": "Jakarta, Jakarta Raya, Indonesia",
-          "achievements": [
-            "Maintained and enhanced features for a P2P fintech mobile application on Android using Kotlin, improving functionality and user engagement.",
-            "Addressed and resolved critical issues to ensure app reliability and performance."
-          ]
-        },
-        {
-          "company": "Ezeelink Indonesia",
+          "company": "Batavianet",
           "role": "Software Engineer",
-          "period": "Februari 2020 - Oktober 2020 (9 bulan)",
-          "location": "Jakarta",
-          "achievements": []
+          "period": "Desember 2018 - Februari 2020",
+          "location": "Jakarta, Indonesia",
+          "achievements": [
+            "Membangun modul inti platform Sales Property enterprise lengkap dengan unit test dan dokumentasi teknis."
+          ]
         }
+      ]
+    },
+    "education": {
+      "title": "Pendidikan & Sertifikasi",
+      "degree": "Sarjana Teknik (S.T.), Teknik Komputer",
+      "institution": "Universitas Atma Jaya Yogyakarta (UAJY)",
+      "period": "2014 - 2018",
+      "thesis": "Evaluasi Situs E-Commerce Terhadap Aktivitas Pengguna Berdasarkan Perspektif Cognitive Load",
+      "certifications": [
+        "Clean Architecture & SOLID Principles for Android in Kotlin",
+        "Jetpack Compose Modern App Development",
+        "Certified Secure Computer User V2 (CSCU)"
       ]
     },
     "cta": {
       "id": "cta",
-      "title": "Siap membangun aplikasi Android Anda selanjutnya?",
-      "subtitle": "Saya saat ini tersedia untuk peluang tingkat senior dan konsultasi arsitektur di Jakarta atau jarak jauh.",
-      "primaryCtaLabel": "Rekrut Saya",
-      "primaryCtaHref": "mailto:yoriworks@gmail.com?subject=Inquiry%20for%20Senior%20Android%20Developer",
+      "title": "Sedang mencari Android Mobile Developer?",
+      "subtitle": "Terbuka untuk posisi Android Mobile Developer, konsultasi arsitektur mobile, dan pengembangan aplikasi Android di Jakarta maupun remote.",
+      "primaryCtaLabel": "Kirim Email",
+      "primaryCtaHref": "mailto:yoriworks@gmail.com?subject=Diskusi%20Peluang%20Android%20Developer%20%7C%20Yohanes%20Rizky%20Gumilir",
       "secondaryCtaLabel": "Terhubung di LinkedIn",
-      "secondaryCtaHref": "https://linkedin.com/in/yorigum"
+      "secondaryCtaHref": "https://linkedin.com/in/yorigum",
+      "copyEmailLabel": "Salin yoriworks@gmail.com",
+      "copiedLabel": "Email disalin"
     }
   }
 }

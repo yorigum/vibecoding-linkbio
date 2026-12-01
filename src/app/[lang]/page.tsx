@@ -4,25 +4,28 @@ import { Metadata } from "next";
 
 export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }): Promise<Metadata> {
   const { lang } = await params;
-  const data = (allPageData as any)[lang] || allPageData.en;
+  const validatedLang = lang === "id" ? "id" : "en";
+  const data = validatedLang === "id" ? allPageData.id : allPageData.en;
+  const seoTitle = data.meta.seoTitle || `${data.meta.name} | Android Mobile Developer`;
+  const seoDescription = data.meta.seoDescription || data.hero.subtitle;
 
   return {
     title: {
-      default: `${data.meta.name} | ${data.hero.headline.split("\n")[0]}`,
-      template: `%s | ${data.meta.name}`,
+      absolute: seoTitle,
     },
-    description: data.hero.subtitle,
+    description: seoDescription,
     alternates: {
-      canonical: `/${lang}`,
+      canonical: `/${validatedLang}`,
       languages: {
         "en": "/en",
         "id": "/id",
       },
     },
     openGraph: {
-      title: `${data.meta.name} | ${data.hero.headline.split("\n")[0]}`,
-      description: data.hero.subtitle,
-      url: `https://yorigum.xyz/${lang}`,
+      title: seoTitle,
+      description: seoDescription,
+      locale: validatedLang === "id" ? "id_ID" : "en_US",
+      url: `https://yorigum.xyz/${validatedLang}`,
     }
   };
 }
@@ -30,7 +33,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
 export default async function Page({ params }: { params: Promise<{ lang: string }> }) {
   const { lang } = await params;
   const validatedLang = (lang === "id" ? "id" : "en") as "en" | "id";
-  const data = (allPageData as any)[validatedLang];
+  const data = validatedLang === "id" ? allPageData.id : allPageData.en;
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -39,14 +42,19 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
     "name": data.meta.name,
     "url": data.meta.website,
     "email": data.meta.email,
-    "jobTitle": validatedLang === "en" ? "Android Developer" : "Pengembang Android Senior",
+    "jobTitle": "Android Mobile Developer",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "PT. Astra Graphia Information Technology (AGIT)"
+    },
+    "award": "Asian Technology Excellence Award (Astra Salesman App contributor)",
     "sameAs": [
       data.meta.linkedin,
       "https://github.com/yorigum",
       "https://medium.com/@yohanesrizky",
       "https://www.instagram.com/yohanesrizky/"
     ],
-    "description": data.hero.subtitle,
+    "description": data.meta.seoDescription || data.hero.subtitle,
     "address": {
       "@type": "PostalAddress",
       "addressLocality": "Jakarta",
@@ -56,10 +64,14 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
       "Android Development",
       "Kotlin",
       "Jetpack Compose",
-      "Mobile Architecture",
       "Clean Architecture",
-      "Music Production",
-      "Sound Design"
+      "Google Maps SDK Integration",
+      "Thermal Printer Protocols (ZPL, ESC/POS, CPCL)",
+      "Fintech KYC Systems",
+      "Mobile Architecture",
+      "CI/CD Pipelines",
+      "Gradle Build Optimization",
+      "Firebase Crashlytics"
     ]
   };
 
