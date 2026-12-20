@@ -40,15 +40,15 @@ export function TechStack({ className, id = "stack" }: TechStackProps) {
       ],
     },
     {
-      category: "Engineering Workflow",
-      headline: "Tooling & Hardware",
-      description: "Iterative profiling, CI/CD automation, and high-performance hardware tuned for enterprise mobile builds.",
+      category: "AI & Cross-Stack",
+      headline: "Workflows & Foundation",
+      description: "AI-assisted engineering discipline paired with prior iOS and .NET backend experience for end-to-end delivery.",
       icon: <LuWorkflow className="w-5 h-5 text-link" />,
       items: [
-        { name: "Android Studio", detail: "Profiler, Layout Inspector" },
-        { name: "Figma & Jira", detail: "Design systems & Agile sprints" },
-        { name: "Legion 5 Pro", detail: "Ryzen 7 5800H, 32GB RAM" },
-        { name: "ThinkPad Workstation", detail: "Linux & Enterprise testing" },
+        { name: "AI Agentic Workflows", detail: "Discovery, Debugging, Plan-First" },
+        { name: "Prior iOS (Swift)", detail: "Fintech App Maintenance & R&D" },
+        { name: "Prior .NET / MVC", detail: "1+ yr Enterprise Web & Backend" },
+        { name: "Hardware Protocols", detail: "ESC/POS & ZPL (ZEScra)" },
       ],
     },
   ];

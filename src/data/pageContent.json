@@ -9,8 +9,8 @@
       "location": "Jakarta, Indonesia"
     },
     "hero": {
-      "headline": "Enterprise Android Architecture,\nHigh-Velocity Mobile Systems",
-      "subtitle": "Senior Android Developer with 5+ years of experience engineering award-winning mobile architectures with Kotlin, Jetpack Compose, and Clean Architecture. Contributor to Astra's enterprise solutions and Sound Designer under yoriworks.",
+      "headline": "Enterprise Android Architecture,\nAI-Enabled Mobile Systems",
+      "subtitle": "Software Engineer with 8 years of experience (6+ years in Mobile, 1+ year in .NET Web/Backend). Specializing in Kotlin, Jetpack Compose, Clean Architecture, and AI-assisted engineering workflows — with production background across Astra's automotive ecosystem, P2P Fintech (Kotlin & Swift), and Sound Design under yoriworks.",
       "primaryCtaLabel": "Explore Technical Stack",
       "primaryCtaHref": "#stack",
       "secondaryCtaLabel": "View Track Record",
@@ -52,7 +52,7 @@
         },
         {
           "title": "Automated Quality & Release",
-          "body": "Enforcing unit and UI regression test suites, continuous static analysis, and automated CI/CD deployment pipelines."
+          "body": "Enforcing unit and UI regression test suites, continuous static analysis, human-verified AI-assisted workflows, and automated CI/CD deployment pipelines."
         }
       ]
     },
@@ -123,7 +123,8 @@
           "achievements": [
             "Significantly contributed to the Salesman App for Astra automotive frontliners, winning the prestigious Asian Technology Excellence Award for operational productivity and customer experience.",
             "Engineered core UI modules and reactive state containers using Kotlin and Jetpack Compose, accelerating the feature delivery lifecycle across multi-functional squads.",
-            "Architected modular Clean Architecture and Hilt dependency injection layers, ensuring zero cyclic dependencies and predictable offline synchronization."
+            "Architected modular Clean Architecture and Hilt dependency injection layers, ensuring zero cyclic dependencies and predictable offline synchronization.",
+            "Adopted structured AI/LLM agentic workflows (business-flow discovery, root-cause bug investigation, and plan-before-execute coding) with manual architectural and code verification."
           ]
         },
         {
@@ -139,11 +140,11 @@
         },
         {
           "company": "Batavianet",
-          "role": "Software Engineer",
+          "role": "Software Engineer (.NET Web & Backend)",
           "period": "Dec 2018 - Feb 2020 (1 year 3 months)",
           "location": "Jakarta, Indonesia",
           "achievements": [
-            "Engineered core modules for an enterprise Sales Property platform, authoring comprehensive unit test suites and architectural documentation.",
+            "Engineered core web and backend modules for an enterprise Sales Property platform using .NET and .NET MVC, authoring comprehensive unit test suites and architectural documentation.",
             "Guaranteed 99%+ release stability and contributed to seamless continuous deployment workflows."
           ]
         },
@@ -173,8 +174,8 @@
     },
     "cta": {
       "id": "cta",
-      "title": "Ready to build scalable mobile solutions?",
-      "subtitle": "Currently open to senior-level opportunities, mobile engineering leadership, and architectural consulting.",
+      "title": "Ready to build resilient, AI-enabled mobile systems?",
+      "subtitle": "Open to permanent senior mobile engineering roles (Android / KMP), cross-stack systems work, and architectural consulting.",
       "primaryCtaLabel": "Initiate Conversation",
       "primaryCtaHref": "mailto:yoriworks@gmail.com?subject=Inquiry%20for%20Senior%20Android%20Developer",
       "secondaryCtaLabel": "Connect on LinkedIn",
@@ -191,8 +192,8 @@
       "location": "Jakarta, Indonesia"
     },
     "hero": {
-      "headline": "Arsitektur Android Enterprise,\nSistem Mobile Berkecepatan Tinggi",
-      "subtitle": "Senior Android Developer berpengalaman 5+ tahun membangun arsitektur mobile pemenang penghargaan dengan Kotlin, Jetpack Compose, dan Clean Architecture. Kontributor solusi enterprise Astra dan Sound Designer di bawah yoriworks.",
+      "headline": "Arsitektur Android Enterprise,\nSistem Mobile Berbasis AI",
+      "subtitle": "Software Engineer berpengalaman 8 tahun (6+ tahun Mobile, 1+ tahun Web/Backend .NET). Fokus pada Kotlin, Jetpack Compose, Clean Architecture, dan alur kerja AI-assisted engineering — dengan rekam jejak di ekosistem otomotif Astra, Fintech P2P (Kotlin & Swift), serta Sound Design di bawah yoriworks.",
       "primaryCtaLabel": "Eksplorasi Stack Teknologi",
       "primaryCtaHref": "#stack",
       "secondaryCtaLabel": "Lihat Rekam Jejak",
@@ -234,7 +235,7 @@
         },
         {
           "title": "Kualitas Otomatis & Rilis",
-          "body": "Menjalankan suite pengujian unit dan regresi UI, analisis statis berkala, serta otomatisasi pipeline CI/CD."
+          "body": "Menjalankan suite pengujian unit dan regresi UI, analisis statis berkala, alur kerja AI-assisted dengan verifikasi manual, serta otomatisasi pipeline CI/CD."
         }
       ]
     },
@@ -305,7 +306,8 @@
           "achievements": [
             "Berkontribusi signifikan pada Salesman App frontliner otomotif Astra yang meraih penghargaan bergengsi Asian Technology Excellence Award untuk produktivitas operasional dan pengalaman pelanggan.",
             "Mengembangkan modul antarmuka reaktif dan manajemen status modern dengan Kotlin dan Jetpack Compose, mempercepat siklus delivery fitur lintas squad.",
-            "Menerapkan Clean Architecture dan Hilt dependency injection, menjamin isolasi modular tanpa dependensi siklik dan sinkronisasi data offline yang andal."
+            "Menerapkan Clean Architecture dan Hilt dependency injection, menjamin isolasi modular tanpa dependensi siklik dan sinkronisasi data offline yang andal.",
+            "Menerapkan alur kerja AI/LLM agentic secara terstruktur (pemetaan alur bisnis, investigasi root cause bug, dan plan-before-execute) disertai verifikasi manual arsitektur dan kualitas kode."
           ]
         },
         {
@@ -321,11 +323,11 @@
         },
         {
           "company": "Batavianet",
-          "role": "Software Engineer",
+          "role": "Software Engineer (.NET Web & Backend)",
           "period": "Desember 2018 - Februari 2020 (1 tahun 3 bulan)",
           "location": "Jakarta, Indonesia",
           "achievements": [
-            "Membangun modul inti sistem Sales Property enterprise, menyusun dokumentasi teknis mendalam dan suite unit testing.",
+            "Membangun modul inti web dan backend sistem Sales Property enterprise menggunakan .NET dan .NET MVC, menyusun dokumentasi teknis mendalam dan suite unit testing.",
             "Memastikan stabilitas rilis di atas 99% dan berkontribusi pada kelancaran deployment berkelanjutan."
           ]
         },
@@ -355,8 +357,8 @@
     },
     "cta": {
       "id": "cta",
-      "title": "Siap membangun solusi mobile yang skalabel?",
-      "subtitle": "Terbuka untuk peluang tingkat senior, kepemimpinan rekayasa mobile, dan konsultasi arsitektur di Jakarta atau jarak jauh.",
+      "title": "Siap membangun sistem mobile yang tangguh & berbasis AI?",
+      "subtitle": "Terbuka untuk posisi tetap tingkat senior (Android / KMP), kolaborasi sistem lintas-stack, dan konsultasi arsitektur di Jakarta (hybrid) atau jarak jauh.",
       "primaryCtaLabel": "Mulai Diskusi",
       "primaryCtaHref": "mailto:yoriworks@gmail.com?subject=Inquiry%20for%20Senior%20Android%20Developer",
       "secondaryCtaLabel": "Terhubung di LinkedIn",
