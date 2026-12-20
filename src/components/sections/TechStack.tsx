@@ -57,24 +57,16 @@ export function TechStack({ className, id = "stack", lang = "en" }: TechStackPro
       ],
     },
     {
-      category: lang === "id" ? "Alur Kerja" : "Engineering Workflow",
-      headline: "VCS, CI/CD & Tooling",
-      description:
-        lang === "id"
-          ? "Alur kerja Git di Azure, pipeline rilis CI/CD, optimasi build Gradle, dan perkakas harian Android."
-          : "Azure Git workflows, CI/CD release pipelines, Gradle build optimization, and daily Android tooling.",
+      category: "AI & Cross-Stack",
+      headline: "Workflows & Foundation",
+      description: "AI-assisted engineering discipline paired with prior iOS and .NET backend experience for end-to-end delivery.",
       icon: <LuWorkflow className="w-5 h-5 text-link" />,
       items: [
-        { name: "VCS & CI/CD", detail: "Azure Repos & Pipelines" },
-        {
-          name: "Gradle Optimization",
-          detail: lang === "id" ? "Build cache & konfigurasi modular" : "Build cache & modular config",
-        },
-        { name: "Android Studio & Postman", detail: "Profiler, Layout Inspector & API" },
-        {
-          name: "Jira, Confluence & Crashlytics",
-          detail: lang === "id" ? "Sprint, dokumentasi & analitik crash" : "Sprints, docs & crash analytics",
-        },
+        { name: "AI Agentic Workflows", detail: "Discovery, Debugging, Plan-First" },
+        { name: "Prior iOS (Swift)", detail: "Fintech App Maintenance & R&D" },
+        { name: "Prior .NET / MVC", detail: "1+ yr Enterprise Web & Backend" },
+        { name: "Hardware Protocols", detail: "ESC/POS & ZPL (ZEScra)" },
+
       ],
     },
   ];

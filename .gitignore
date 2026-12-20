@@ -42,3 +42,6 @@ next-env.d.ts
 
 .vercel
 .env*.local
+
+# local reference documents
+WEF_Future_of_Jobs_Report_2027.pdf

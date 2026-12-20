@@ -14,12 +14,13 @@
       "navCtaHref": "#cta"
     },
     "hero": {
-      "headline": "Android Mobile Developer\nfor Production Mobile Apps",
-      "subtitle": "I build maintainable Android apps with Kotlin, Jetpack Compose, and Clean Architecture. At Astra/AGIT, I ship the Salesman and Workshop dealer apps, maps workflows, and an internal multi-protocol mobile printer library.",
-      "primaryCtaLabel": "View Case Studies",
-      "primaryCtaHref": "#case-studies",
-      "secondaryCtaLabel": "Explore Tech Stack",
-      "secondaryCtaHref": "#stack"
+      "headline": "Enterprise Android Architecture,\nAI-Enabled Mobile Systems",
+      "subtitle": "Software Engineer with 8 years of experience (6+ years in Mobile, 1+ year in .NET Web/Backend). Specializing in Kotlin, Jetpack Compose, Clean Architecture, and AI-assisted engineering workflows — with production background across Astra's automotive ecosystem, P2P Fintech (Kotlin & Swift), and Sound Design under yoriworks.",
+      "primaryCtaLabel": "Explore Technical Stack",
+      "primaryCtaHref": "#stack",
+      "secondaryCtaLabel": "View Track Record",
+      "secondaryCtaHref": "#career"
+
     },
     "features": {
       "id": "services",
@@ -48,14 +49,9 @@
           ]
         },
         {
-          "title": "Hardware, Maps & Offline Sync",
-          "description": "Integrating field-ready device capabilities including mobile thermal printers, maps, and local-first Room persistence.",
-          "icon": "cloud",
-          "highlights": [
-            "Printer commands: ZPL, ESC/POS, CPCL",
-            "Maps and location tracking workflows",
-            "Room caching and GraphQL / REST sync"
-          ]
+          "title": "Automated Quality & Release",
+          "body": "Enforcing unit and UI regression test suites, continuous static analysis, human-verified AI-assisted workflows, and automated CI/CD deployment pipelines."
+
         }
       ]
     },
@@ -134,10 +130,11 @@
           "period": "June 2022 - Present",
           "location": "Jakarta Selatan, Indonesia",
           "achievements": [
-            "Contributed to Astra's Salesman (Sales) and Workshop (After-Sales) mobile apps, with the Salesman App winning the Asian Technology Excellence Award.",
-            "Built an internal mobile printer integration library supporting multiple command protocols (ZPL, ESC/POS, CPCL) for field receipt and document printing.",
-            "Implemented maps integration and Jetpack Compose UI modules backed by Clean Architecture and Hilt dependency injection.",
-            "Managed Azure Git workflows, CI/CD build and publish pipelines, Gradle build optimization, and Firebase Crashlytics monitoring alongside Jira and Confluence."
+            "Significantly contributed to the Salesman App for Astra automotive frontliners, winning the prestigious Asian Technology Excellence Award for operational productivity and customer experience.",
+            "Engineered core UI modules and reactive state containers using Kotlin and Jetpack Compose, accelerating the feature delivery lifecycle across multi-functional squads.",
+            "Architected modular Clean Architecture and Hilt dependency injection layers, ensuring zero cyclic dependencies and predictable offline synchronization.",
+            "Adopted structured AI/LLM agentic workflows (business-flow discovery, root-cause bug investigation, and plan-before-execute coding) with manual architectural and code verification."
+
           ]
         },
         {
@@ -175,10 +172,10 @@
     },
     "cta": {
       "id": "cta",
-      "title": "Looking for an Android Mobile Developer?",
-      "subtitle": "Open to Android Mobile Developer roles, mobile architecture consulting, and technical leadership in Jakarta or remote.",
-      "primaryCtaLabel": "Email Me",
-      "primaryCtaHref": "mailto:yoriworks@gmail.com?subject=Android%20Engineering%20Inquiry%20%7C%20Yohanes%20Rizky%20Gumilir",
+      "title": "Ready to build resilient, AI-enabled mobile systems?",
+      "subtitle": "Open to permanent senior mobile engineering roles (Android / KMP), cross-stack systems work, and architectural consulting.",
+      "primaryCtaLabel": "Initiate Conversation",
+      "primaryCtaHref": "mailto:yoriworks@gmail.com?subject=Inquiry%20for%20Senior%20Android%20Developer",
       "secondaryCtaLabel": "Connect on LinkedIn",
       "secondaryCtaHref": "https://linkedin.com/in/yorigum",
       "copyEmailLabel": "Copy yoriworks@gmail.com",
@@ -200,12 +197,12 @@
       "navCtaHref": "#cta"
     },
     "hero": {
-      "headline": "Android Mobile Developer\nuntuk Aplikasi Mobile Enterprise",
-      "subtitle": "Saya membangun aplikasi Android dengan Kotlin, Jetpack Compose, dan Clean Architecture. Di Astra/AGIT, saya mengembangkan aplikasi Salesman dan Workshop, integrasi peta, serta pustaka internal printer mobile.",
-      "primaryCtaLabel": "Lihat Studi Kasus",
-      "primaryCtaHref": "#case-studies",
-      "secondaryCtaLabel": "Lihat Stack Teknologi",
-      "secondaryCtaHref": "#stack"
+      "headline": "Arsitektur Android Enterprise,\nSistem Mobile Berbasis AI",
+      "subtitle": "Software Engineer berpengalaman 8 tahun (6+ tahun Mobile, 1+ tahun Web/Backend .NET). Fokus pada Kotlin, Jetpack Compose, Clean Architecture, dan alur kerja AI-assisted engineering — dengan rekam jejak di ekosistem otomotif Astra, Fintech P2P (Kotlin & Swift), serta Sound Design di bawah yoriworks.",
+      "primaryCtaLabel": "Eksplorasi Stack Teknologi",
+      "primaryCtaHref": "#stack",
+      "secondaryCtaLabel": "Lihat Rekam Jejak",
+      "secondaryCtaHref": "#career"
     },
     "features": {
       "id": "services",
@@ -234,14 +231,8 @@
           ]
         },
         {
-          "title": "Perangkat Keras, Peta & Sinkronisasi",
-          "description": "Mengintegrasikan kebutuhan aplikasi lapangan mulai dari printer termal mobile, peta, hingga penyimpanan lokal Room.",
-          "icon": "cloud",
-          "highlights": [
-            "Protokol printer: ZPL, ESC/POS, CPCL",
-            "Alur peta dan pelacakan lokasi",
-            "Cache Room serta sinkronisasi GraphQL / REST"
-          ]
+          "title": "Kualitas Otomatis & Rilis",
+          "body": "Menjalankan suite pengujian unit dan regresi UI, analisis statis berkala, alur kerja AI-assisted dengan verifikasi manual, serta otomatisasi pipeline CI/CD."
         }
       ]
     },
@@ -320,10 +311,10 @@
           "period": "Juni 2022 - Sekarang",
           "location": "Jakarta Selatan, Indonesia",
           "achievements": [
-            "Berkontribusi pada aplikasi Salesman (penjualan) dan Workshop (purnajual) Astra, dengan Salesman App meraih penghargaan Asian Technology Excellence Award.",
-            "Membangun pustaka internal integrasi printer mobile yang mendukung protokol ZPL, ESC/POS, dan CPCL untuk pencetakan dokumen di lapangan.",
-            "Mengimplementasikan integrasi peta serta modul UI Jetpack Compose berbasis Clean Architecture dan Hilt.",
-            "Mengelola alur kerja Git di Azure, pipeline CI/CD untuk build dan rilis, optimasi build Gradle, serta pemantauan Firebase Crashlytics bersama Jira dan Confluence."
+            "Berkontribusi signifikan pada Salesman App frontliner otomotif Astra yang meraih penghargaan bergengsi Asian Technology Excellence Award untuk produktivitas operasional dan pengalaman pelanggan.",
+            "Mengembangkan modul antarmuka reaktif dan manajemen status modern dengan Kotlin dan Jetpack Compose, mempercepat siklus delivery fitur lintas squad.",
+            "Menerapkan Clean Architecture dan Hilt dependency injection, menjamin isolasi modular tanpa dependensi siklik dan sinkronisasi data offline yang andal.",
+            "Menerapkan alur kerja AI/LLM agentic secara terstruktur (pemetaan alur bisnis, investigasi root cause bug, dan plan-before-execute) disertai verifikasi manual arsitektur dan kualitas kode."
           ]
         },
         {
@@ -338,8 +329,18 @@
         },
         {
           "company": "Batavianet",
-          "role": "Software Engineer",
-          "period": "Desember 2018 - Februari 2020",
+          "role": "Software Engineer (.NET Web & Backend)",
+          "period": "Desember 2018 - Februari 2020 (1 tahun 3 bulan)",
+          "location": "Jakarta, Indonesia",
+          "achievements": [
+            "Membangun modul inti web dan backend sistem Sales Property enterprise menggunakan .NET dan .NET MVC, menyusun dokumentasi teknis mendalam dan suite unit testing.",
+            "Memastikan stabilitas rilis di atas 99% dan berkontribusi pada kelancaran deployment berkelanjutan."
+          ]
+        },
+        {
+          "company": "yoriworks record",
+          "role": "Music Producer & Audio Engineer",
+          "period": "Januari 2015 - Sekarang (11+ tahun)",
           "location": "Jakarta, Indonesia",
           "achievements": [
             "Membangun modul inti platform Sales Property enterprise lengkap dengan unit test dan dokumentasi teknis."
@@ -361,10 +362,10 @@
     },
     "cta": {
       "id": "cta",
-      "title": "Sedang mencari Android Mobile Developer?",
-      "subtitle": "Terbuka untuk posisi Android Mobile Developer, konsultasi arsitektur mobile, dan pengembangan aplikasi Android di Jakarta maupun remote.",
-      "primaryCtaLabel": "Kirim Email",
-      "primaryCtaHref": "mailto:yoriworks@gmail.com?subject=Diskusi%20Peluang%20Android%20Developer%20%7C%20Yohanes%20Rizky%20Gumilir",
+      "title": "Siap membangun sistem mobile yang tangguh & berbasis AI?",
+      "subtitle": "Terbuka untuk posisi tetap tingkat senior (Android / KMP), kolaborasi sistem lintas-stack, dan konsultasi arsitektur di Jakarta (hybrid) atau jarak jauh.",
+      "primaryCtaLabel": "Mulai Diskusi",
+      "primaryCtaHref": "mailto:yoriworks@gmail.com?subject=Inquiry%20for%20Senior%20Android%20Developer",
       "secondaryCtaLabel": "Terhubung di LinkedIn",
       "secondaryCtaHref": "https://linkedin.com/in/yorigum",
       "copyEmailLabel": "Salin yoriworks@gmail.com",
