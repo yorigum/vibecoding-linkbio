@@ -49,9 +49,14 @@
           ]
         },
         {
-          "title": "Automated Quality & Release",
-          "body": "Enforcing unit and UI regression test suites, continuous static analysis, human-verified AI-assisted workflows, and automated CI/CD deployment pipelines."
-
+          "title": "Hardware, Maps & Offline Sync",
+          "description": "Integrating field-ready device capabilities including mobile thermal printers, maps, and local-first Room persistence.",
+          "icon": "cloud",
+          "highlights": [
+            "Printer commands: ZPL, ESC/POS, CPCL",
+            "Maps and location tracking workflows",
+            "Room caching and GraphQL / REST sync"
+          ]
         }
       ]
     },
@@ -149,11 +154,11 @@
         },
         {
           "company": "Batavianet",
-          "role": "Software Engineer",
-          "period": "Dec 2018 - Feb 2020",
+          "role": "Software Engineer (.NET Web & Backend)",
+          "period": "Dec 2018 - Feb 2020 (1 year 3 months)",
           "location": "Jakarta, Indonesia",
           "achievements": [
-            "Developed core modules for an enterprise Sales Property platform with unit tests and technical documentation."
+            "Developed core web and backend modules for an enterprise Sales Property platform using .NET and .NET MVC, with unit tests and technical documentation."
           ]
         }
       ]
@@ -231,8 +236,14 @@
           ]
         },
         {
-          "title": "Kualitas Otomatis & Rilis",
-          "body": "Menjalankan suite pengujian unit dan regresi UI, analisis statis berkala, alur kerja AI-assisted dengan verifikasi manual, serta otomatisasi pipeline CI/CD."
+          "title": "Perangkat Keras, Peta & Sinkronisasi",
+          "description": "Mengintegrasikan kebutuhan aplikasi lapangan mulai dari printer termal mobile, peta, hingga penyimpanan lokal Room.",
+          "icon": "cloud",
+          "highlights": [
+            "Protokol printer: ZPL, ESC/POS, CPCL",
+            "Alur peta dan pelacakan lokasi",
+            "Cache Room serta sinkronisasi GraphQL / REST"
+          ]
         }
       ]
     },
@@ -343,7 +354,8 @@
           "period": "Januari 2015 - Sekarang (11+ tahun)",
           "location": "Jakarta, Indonesia",
           "achievements": [
-            "Membangun modul inti platform Sales Property enterprise lengkap dengan unit test dan dokumentasi teknis."
+            "Meraih Juara 1 Jingle ISC APTIK 2017 dan Juara 3 Kompetisi Video IFEST '17 untuk komposisi musik dan rekayasa audio orisinal.",
+            "Memproduksi jingle komersial, sound design kustom, dan master audio pascaproduksi untuk kebutuhan branding multimedia."
           ]
         }
       ]
