@@ -42,7 +42,7 @@ export function DevTools({
   if (!tools || tools.length === 0) return null;
 
   return (
-    <section id={id} className={cn("py-12 sm:py-16 bg-page", className)}>
+    <section id={id} className={cn("scroll-mt-24 py-12 sm:py-16 bg-page", className)}>
       <Container>
         <motion.header
           initial={{ opacity: 0, y: 20 }}

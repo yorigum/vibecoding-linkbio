@@ -53,17 +53,17 @@ export function BrandLogo({ className }: { className?: string }) {
       </g>
       <g transform="matrix(1, 0, 0, 1, 905, 272)">
         <g clipPath="url(#4024bf4943)">
-          <g fill="#8c52ff" fillOpacity="1">
+          <g fill="var(--color-link)" fillOpacity="1">
             <g transform="translate(0.525991, 406.231634)">
               <path d="M 11.796875 -117.921875 L 125 -232.296875 L 161.546875 -196.140625 L 83.71875 -118.3125 L 161.546875 -40.484375 L 125.390625 -4.328125 Z "/>
             </g>
           </g>
-          <g fill="#8c52ff" fillOpacity="1">
+          <g fill="var(--color-link)" fillOpacity="1">
             <g transform="translate(173.867346, 406.231634)">
               <path d="M 151.71875 -263.359375 L 69.171875 0 L 11.796875 0 L 94.328125 -263.359375 Z "/>
             </g>
           </g>
-          <g fill="#8c52ff" fillOpacity="1">
+          <g fill="var(--color-link)" fillOpacity="1">
             <g transform="translate(337.382137, 406.231634)">
               <path d="M 11.796875 -39.703125 L 89.21875 -117.921875 L 11.796875 -195.359375 L 47.953125 -231.515625 L 161.546875 -117.921875 L 47.953125 -3.9375 Z "/>
             </g>

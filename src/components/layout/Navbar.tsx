@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useRouter, usePathname } from "next/navigation";
 import { Button } from "@/components/ui/Button";
 import { cn } from "@/lib/cn";
@@ -39,25 +39,36 @@ export function Navbar({
 }: NavbarProps) {
   const router = useRouter();
   const pathname = usePathname();
+  const sentinelRef = useRef<HTMLDivElement>(null);
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   useEffect(() => {
-    const handleScroll = () => {
-      setIsScrolled(window.scrollY > 20);
-    };
-
-    window.addEventListener("scroll", handleScroll);
-    return () => window.removeEventListener("scroll", handleScroll);
+    const sentinel = sentinelRef.current;
+    if (!sentinel) return;
+    const observer = new IntersectionObserver(
+      ([entry]) => setIsScrolled(!entry.isIntersecting),
+      { threshold: 0 }
+    );
+    observer.observe(sentinel);
+    return () => observer.disconnect();
   }, []);
 
-  // Lock scroll when mobile menu is open
+  // Lock scroll and support Escape key when mobile menu is open
   useEffect(() => {
-    if (mobileMenuOpen) {
-      document.body.style.overflow = "hidden";
-    } else {
+    if (!mobileMenuOpen) {
       document.body.style.overflow = "";
+      return;
     }
+    document.body.style.overflow = "hidden";
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setMobileMenuOpen(false);
+    };
+    window.addEventListener("keydown", handleKeyDown);
+    return () => {
+      document.body.style.overflow = "";
+      window.removeEventListener("keydown", handleKeyDown);
+    };
   }, [mobileMenuOpen]);
 
   const toggleLang = () => {
@@ -80,15 +91,17 @@ export function Navbar({
   };
 
   return (
-    <nav
-      className={cn(
-        "sticky top-0 z-50 w-full transition-all duration-300",
-        isScrolled
-          ? "border-b border-border bg-page/70 backdrop-blur-2xl backdrop-saturate-150"
-          : "bg-transparent",
-        className
-      )}
-    >
+    <>
+      <div ref={sentinelRef} aria-hidden="true" className="h-px w-full -mb-px pointer-events-none" />
+      <nav
+        className={cn(
+          "sticky top-0 z-50 w-full transition-all duration-300",
+          isScrolled
+            ? "border-b border-border bg-page/70 backdrop-blur-2xl backdrop-saturate-150"
+            : "bg-transparent",
+          className
+        )}
+      >
       <Container
         className={cn(
           "flex items-center justify-between relative transition-all duration-300",
@@ -121,8 +134,9 @@ export function Navbar({
         {/* CTA & Theme Toggle (Right - Desktop) */}
         <div className="hidden md:flex flex-1 items-center justify-end gap-3">
           <button
+            type="button"
             onClick={toggleLang}
-            className="flex items-center justify-center rounded-full p-2 text-sm font-medium text-secondary transition hover:bg-hover hover:text-primary focus:outline-none"
+            className="flex min-h-11 min-w-11 items-center justify-center rounded-full px-3 text-sm font-medium text-secondary transition hover:bg-hover hover:text-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-link/60 focus-visible:ring-offset-2 focus-visible:ring-offset-page"
             title="Toggle Language"
             aria-label="Toggle Language"
           >
@@ -135,10 +149,11 @@ export function Navbar({
         </div>
 
         {/* Mobile controls */}
-        <div className="flex items-center gap-2 md:hidden">
+        <div className="flex items-center gap-1.5 md:hidden">
           <button
+            type="button"
             onClick={toggleLang}
-            className="flex items-center justify-center rounded-full p-2 text-sm font-medium text-secondary transition hover:bg-hover hover:text-primary focus:outline-none"
+            className="flex min-h-11 min-w-11 items-center justify-center rounded-full px-3 text-sm font-medium text-secondary transition hover:bg-hover hover:text-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-link/60 focus-visible:ring-offset-2 focus-visible:ring-offset-page"
             aria-label="Toggle Language"
           >
             {lang === "en" ? "EN" : "ID"}
@@ -146,9 +161,10 @@ export function Navbar({
           <ThemeToggle />
           <button
             type="button"
-            className="rounded-md p-1 ml-2 text-secondary transition hover:bg-hover hover:text-primary focus:outline-none"
+            className="inline-flex min-h-11 min-w-11 items-center justify-center rounded-md text-secondary transition hover:bg-hover hover:text-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-link/60 focus-visible:ring-offset-2 focus-visible:ring-offset-page"
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
             aria-label="Toggle menu"
+            aria-expanded={mobileMenuOpen}
           >
             {mobileMenuOpen ? <FiX className="h-6 w-6" /> : <FiMenu className="h-6 w-6" />}
           </button>
@@ -190,6 +206,7 @@ export function Navbar({
           </motion.div>
         )}
       </AnimatePresence>
-    </nav>
+      </nav>
+    </>
   );
 }

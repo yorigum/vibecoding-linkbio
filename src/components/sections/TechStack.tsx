@@ -2,23 +2,37 @@
 
 import { Container } from "@/components/layout/Container";
 import { motion } from "motion/react";
-import {
-  SiKotlin, SiJetpackcompose, SiGraphql, SiSqlite,
-  SiFigma, SiJira, SiAndroidstudio
-} from "react-icons/si";
-import { LuLayoutTemplate, LuCpu, LuMonitor, LuLaptop, LuShieldCheck, LuLayers, LuWorkflow } from "react-icons/lu";
+import { SiKotlin } from "react-icons/si";
+import { LuLayers, LuWorkflow } from "react-icons/lu";
 
 export interface TechStackProps {
   className?: string;
   id?: string;
+  lang?: "en" | "id";
 }
 
-export function TechStack({ className, id = "stack" }: TechStackProps) {
+export function TechStack({ className, id = "stack", lang = "en" }: TechStackProps) {
+  const copy =
+    lang === "id"
+      ? {
+          eyebrow: "Kapabilitas Teknis",
+          title: "Stack Teknologi Android",
+          subtitle: "Perangkat dan pustaka yang saya gunakan sehari-hari untuk membangun aplikasi Android produksi.",
+        }
+      : {
+          eyebrow: "Technical Capabilities",
+          title: "Android Tech Stack",
+          subtitle: "The core libraries, protocols, and tooling I use daily to ship production Android apps.",
+        };
+
   const capabilities = [
     {
-      category: "Mobile Foundation",
-      headline: "Modern Android Core",
-      description: "Production-tested Kotlin, declarative UI with Jetpack Compose, Coroutines, and reactive asynchronous state flows.",
+      category: lang === "id" ? "Fondasi Mobile" : "Mobile Foundation",
+      headline: lang === "id" ? "Inti Android Modern" : "Modern Android Core",
+      description:
+        lang === "id"
+          ? "Kotlin di lingkungan produksi, UI deklaratif Jetpack Compose, Coroutines, dan pengelolaan state reaktif."
+          : "Production Kotlin, declarative UI with Jetpack Compose, Coroutines, and reactive state flows.",
       icon: <SiKotlin className="w-5 h-5 text-link" />,
       items: [
         { name: "Kotlin", detail: "Coroutines, Flow, DSLs" },
@@ -28,15 +42,18 @@ export function TechStack({ className, id = "stack" }: TechStackProps) {
       ],
     },
     {
-      category: "Data & Systems",
-      headline: "Persistence & APIs",
-      description: "Robust offline-first persistence, real-time GraphQL synchronization, and enterprise REST client architectures.",
+      category: lang === "id" ? "Data & Perangkat" : "Data & Hardware",
+      headline: lang === "id" ? "Persistensi, Peta & Printer" : "Persistence, Maps & Printing",
+      description:
+        lang === "id"
+          ? "Sinkronisasi lokal Room, integrasi peta, komunikasi API GraphQL/REST, dan protokol printer termal."
+          : "Offline-first Room persistence, Maps SDK integration, GraphQL/REST clients, and thermal printer protocols.",
       icon: <LuLayers className="w-5 h-5 text-link" />,
       items: [
-        { name: "Room / SQLite", detail: "Reactive DB & Migrations" },
-        { name: "Apollo GraphQL", detail: "Normalized Cache & Mutations" },
-        { name: "Retrofit & OkHttp", detail: "Auth Interceptors & Caching" },
-        { name: "Firebase Suite", detail: "Cloud Messaging, Crashlytics" },
+        { name: "Printer SDK", detail: "ZPL, ESC/POS, CPCL" },
+        { name: "Maps & Location", detail: "Field routing & tracking" },
+        { name: "Room & GraphQL", detail: "Offline cache & Apollo sync" },
+        { name: "Retrofit & Firebase", detail: "REST, Crashlytics, FCM" },
       ],
     },
     {
@@ -49,12 +66,13 @@ export function TechStack({ className, id = "stack" }: TechStackProps) {
         { name: "Prior iOS (Swift)", detail: "Fintech App Maintenance & R&D" },
         { name: "Prior .NET / MVC", detail: "1+ yr Enterprise Web & Backend" },
         { name: "Hardware Protocols", detail: "ESC/POS & ZPL (ZEScra)" },
+
       ],
     },
   ];
 
   return (
-    <section id={id} className={`py-16 sm:py-24 bg-page/50 ${className}`}>
+    <section id={id} className={`scroll-mt-24 py-16 sm:py-24 bg-page/50 ${className ?? ""}`}>
       <Container>
         <motion.header
           initial={{ opacity: 0, y: 16 }}
@@ -63,12 +81,12 @@ export function TechStack({ className, id = "stack" }: TechStackProps) {
           transition={{ duration: 0.6 }}
           className="max-w-2xl mb-12"
         >
-          <p className="text-xs font-semibold tracking-wider uppercase text-link mb-2">Technical Capabilities</p>
+          <p className="text-xs font-semibold tracking-wider uppercase text-link mb-2">{copy.eyebrow}</p>
           <h2 className="text-3xl font-bold tracking-tight text-primary sm:text-4xl">
-            Tech Stack & Architectural Standards
+            {copy.title}
           </h2>
           <p className="mt-4 text-base text-secondary leading-relaxed">
-            Scalable Android architectures built with modern declarative toolchains and rigorous testing paradigms.
+            {copy.subtitle}
           </p>
         </motion.header>
 

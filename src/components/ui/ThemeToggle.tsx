@@ -29,7 +29,7 @@ export function ThemeToggle() {
   };
 
   return (
-    <Button variant="ghost" className="p-2 min-h-0 min-w-0" onClick={toggleTheme} aria-label="Toggle Theme">
+    <Button variant="ghost" className="p-2 min-h-11 min-w-11" onClick={toggleTheme} aria-label="Toggle Theme">
       <span className="grid h-5 w-5 place-items-center">
         {!mounted ? null : isDark ? <FiSun className="h-5 w-5 text-secondary" /> : <FiMoon className="h-5 w-5 text-secondary" />}
       </span>
